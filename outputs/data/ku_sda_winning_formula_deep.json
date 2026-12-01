@@ -1,0 +1,2576 @@
+{
+  "team_seasons": [
+    {
+      "year": 2023,
+      "t_code": 1001,
+      "code": "SS",
+      "team": "삼성",
+      "W": 61,
+      "L": 82,
+      "Domestic_WAR": 20.54,
+      "Foreign_WAR": 9.21,
+      "Total_WAR": 29.75,
+      "Dom_Bat_WAR": 15.71,
+      "Dom_Bat_Top5": 16.04,
+      "Dom_Bat_Depth": -0.33,
+      "Dom_Pit_WAR": 4.83,
+      "Dom_SP_WAR": 5.7,
+      "Dom_RP_WAR": -0.87,
+      "For_Pit_WAR": 8.55,
+      "For_Bat_WAR": 0.66,
+      "SP_ERA": 3.99,
+      "RP_ERA": 5.58,
+      "OBP": 0.3342,
+      "SLG": 0.3682,
+      "Dom_SP_IP_pct": 54.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 19,
+      "one_run_L": 20,
+      "one_run_wpct": 0.487,
+      "top_for_p": [
+        [
+          "뷰캐넌",
+          5.57
+        ],
+        [
+          "수아레즈",
+          2.2
+        ]
+      ],
+      "top_for_b": [
+        [
+          "피렐라",
+          0.66
+        ]
+      ],
+      "top_dom": [
+        [
+          "구자욱",
+          5.43
+        ],
+        [
+          "원태인",
+          3.89
+        ],
+        [
+          "강민호",
+          3.4
+        ]
+      ],
+      "rank": 8,
+      "is_po": false
+    },
+    {
+      "year": 2023,
+      "t_code": 2002,
+      "code": "HT",
+      "team": "KIA",
+      "W": 73,
+      "L": 69,
+      "Domestic_WAR": 37.12,
+      "Foreign_WAR": 7.29,
+      "Total_WAR": 44.41,
+      "Dom_Bat_WAR": 22.02,
+      "Dom_Bat_Top5": 18.22,
+      "Dom_Bat_Depth": 3.8,
+      "Dom_Pit_WAR": 15.1,
+      "Dom_SP_WAR": 8.75,
+      "Dom_RP_WAR": 6.35,
+      "For_Pit_WAR": 3.29,
+      "For_Bat_WAR": 4.0,
+      "SP_ERA": 4.39,
+      "RP_ERA": 3.77,
+      "OBP": 0.3447,
+      "SLG": 0.3904,
+      "Dom_SP_IP_pct": 62.5,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 15,
+      "one_run_L": 21,
+      "one_run_wpct": 0.417,
+      "top_for_p": [
+        [
+          "파노니",
+          1.77
+        ],
+        [
+          "앤더슨",
+          1.33
+        ]
+      ],
+      "top_for_b": [
+        [
+          "소크라테스",
+          4.0
+        ]
+      ],
+      "top_dom": [
+        [
+          "박찬호",
+          4.23
+        ],
+        [
+          "최형우",
+          3.85
+        ],
+        [
+          "김도영",
+          3.76
+        ]
+      ],
+      "rank": 6,
+      "is_po": false
+    },
+    {
+      "year": 2023,
+      "t_code": 3001,
+      "code": "LT",
+      "team": "롯데",
+      "W": 68,
+      "L": 76,
+      "Domestic_WAR": 24.39,
+      "Foreign_WAR": 9.37,
+      "Total_WAR": 33.75,
+      "Dom_Bat_WAR": 13.97,
+      "Dom_Bat_Top5": 12.59,
+      "Dom_Bat_Depth": 1.38,
+      "Dom_Pit_WAR": 10.42,
+      "Dom_SP_WAR": 7.72,
+      "Dom_RP_WAR": 2.7,
+      "For_Pit_WAR": 8.83,
+      "For_Bat_WAR": 0.53,
+      "SP_ERA": 3.8,
+      "RP_ERA": 4.72,
+      "OBP": 0.3385,
+      "SLG": 0.3623,
+      "Dom_SP_IP_pct": 58.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 13,
+      "one_run_L": 18,
+      "one_run_wpct": 0.419,
+      "top_for_p": [
+        [
+          "반즈",
+          4.85
+        ],
+        [
+          "윌커슨",
+          2.6
+        ]
+      ],
+      "top_for_b": [
+        [
+          "구드럼",
+          0.4
+        ]
+      ],
+      "top_dom": [
+        [
+          "박세웅",
+          3.68
+        ],
+        [
+          "전준우",
+          3.53
+        ],
+        [
+          "나균안",
+          2.9
+        ]
+      ],
+      "rank": 7,
+      "is_po": false
+    },
+    {
+      "year": 2023,
+      "t_code": 5002,
+      "code": "LG",
+      "team": "LG",
+      "W": 86,
+      "L": 56,
+      "Domestic_WAR": 42.87,
+      "Foreign_WAR": 12.94,
+      "Total_WAR": 55.81,
+      "Dom_Bat_WAR": 28.54,
+      "Dom_Bat_Top5": 24.13,
+      "Dom_Bat_Depth": 4.4,
+      "Dom_Pit_WAR": 14.33,
+      "Dom_SP_WAR": 5.46,
+      "Dom_RP_WAR": 8.88,
+      "For_Pit_WAR": 7.81,
+      "For_Bat_WAR": 5.13,
+      "SP_ERA": 3.89,
+      "RP_ERA": 3.42,
+      "OBP": 0.3612,
+      "SLG": 0.3942,
+      "Dom_SP_IP_pct": 60.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 21,
+      "one_run_L": 19,
+      "one_run_wpct": 0.525,
+      "top_for_p": [
+        [
+          "플럿코",
+          4.44
+        ],
+        [
+          "켈리",
+          3.37
+        ]
+      ],
+      "top_for_b": [
+        [
+          "오스틴",
+          5.13
+        ]
+      ],
+      "top_dom": [
+        [
+          "홍창기",
+          6.89
+        ],
+        [
+          "오지환",
+          5.17
+        ],
+        [
+          "박동원",
+          4.26
+        ]
+      ],
+      "rank": 1,
+      "is_po": true
+    },
+    {
+      "year": 2023,
+      "t_code": 6002,
+      "code": "OB",
+      "team": "두산",
+      "W": 74,
+      "L": 68,
+      "Domestic_WAR": 28.67,
+      "Foreign_WAR": 11.26,
+      "Total_WAR": 39.93,
+      "Dom_Bat_WAR": 19.43,
+      "Dom_Bat_Top5": 18.62,
+      "Dom_Bat_Depth": 0.81,
+      "Dom_Pit_WAR": 9.25,
+      "Dom_SP_WAR": 8.24,
+      "Dom_RP_WAR": 1.0,
+      "For_Pit_WAR": 8.67,
+      "For_Bat_WAR": 2.59,
+      "SP_ERA": 3.57,
+      "RP_ERA": 4.48,
+      "OBP": 0.3319,
+      "SLG": 0.3729,
+      "Dom_SP_IP_pct": 61.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 14,
+      "one_run_L": 18,
+      "one_run_wpct": 0.438,
+      "top_for_p": [
+        [
+          "알칸타라",
+          5.36
+        ],
+        [
+          "브랜든",
+          3.3
+        ]
+      ],
+      "top_for_b": [
+        [
+          "로하스",
+          2.59
+        ]
+      ],
+      "top_dom": [
+        [
+          "양의지",
+          6.18
+        ],
+        [
+          "정수빈",
+          4.4
+        ],
+        [
+          "곽빈",
+          3.92
+        ]
+      ],
+      "rank": 5,
+      "is_po": true
+    },
+    {
+      "year": 2023,
+      "t_code": 7002,
+      "code": "HH",
+      "team": "한화",
+      "W": 58,
+      "L": 80,
+      "Domestic_WAR": 22.6,
+      "Foreign_WAR": 4.47,
+      "Total_WAR": 27.08,
+      "Dom_Bat_WAR": 15.55,
+      "Dom_Bat_Top5": 16.14,
+      "Dom_Bat_Depth": -0.59,
+      "Dom_Pit_WAR": 7.06,
+      "Dom_SP_WAR": 4.44,
+      "Dom_RP_WAR": 2.62,
+      "For_Pit_WAR": 5.99,
+      "For_Bat_WAR": -1.52,
+      "SP_ERA": 4.26,
+      "RP_ERA": 4.59,
+      "OBP": 0.3245,
+      "SLG": 0.3504,
+      "Dom_SP_IP_pct": 63.9,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 17,
+      "one_run_L": 12,
+      "one_run_wpct": 0.586,
+      "top_for_p": [
+        [
+          "페냐",
+          3.7
+        ],
+        [
+          "산체스",
+          2.2
+        ]
+      ],
+      "top_for_b": [
+        [
+          "윌리엄스",
+          -0.59
+        ]
+      ],
+      "top_dom": [
+        [
+          "노시환",
+          6.74
+        ],
+        [
+          "최재훈",
+          3.33
+        ],
+        [
+          "문동주",
+          2.67
+        ]
+      ],
+      "rank": 9,
+      "is_po": false
+    },
+    {
+      "year": 2023,
+      "t_code": 9002,
+      "code": "SK",
+      "team": "SSG",
+      "W": 76,
+      "L": 65,
+      "Domestic_WAR": 27.63,
+      "Foreign_WAR": 9.73,
+      "Total_WAR": 37.36,
+      "Dom_Bat_WAR": 17.18,
+      "Dom_Bat_Top5": 14.76,
+      "Dom_Bat_Depth": 2.42,
+      "Dom_Pit_WAR": 10.45,
+      "Dom_SP_WAR": 5.23,
+      "Dom_RP_WAR": 5.22,
+      "For_Pit_WAR": 5.78,
+      "For_Bat_WAR": 3.95,
+      "SP_ERA": 4.47,
+      "RP_ERA": 4.15,
+      "OBP": 0.3357,
+      "SLG": 0.389,
+      "Dom_SP_IP_pct": 67.9,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 22,
+      "one_run_L": 15,
+      "one_run_wpct": 0.595,
+      "top_for_p": [
+        [
+          "엘리아스",
+          2.92
+        ],
+        [
+          "맥카티",
+          2.87
+        ]
+      ],
+      "top_for_b": [
+        [
+          "에레디아",
+          3.95
+        ]
+      ],
+      "top_dom": [
+        [
+          "최정",
+          5.42
+        ],
+        [
+          "박성한",
+          3.66
+        ],
+        [
+          "김광현",
+          3.63
+        ]
+      ],
+      "rank": 3,
+      "is_po": true
+    },
+    {
+      "year": 2023,
+      "t_code": 10001,
+      "code": "WO",
+      "team": "키움",
+      "W": 58,
+      "L": 83,
+      "Domestic_WAR": 16.97,
+      "Foreign_WAR": 9.06,
+      "Total_WAR": 26.03,
+      "Dom_Bat_WAR": 8.96,
+      "Dom_Bat_Top5": 15.68,
+      "Dom_Bat_Depth": -6.71,
+      "Dom_Pit_WAR": 8.01,
+      "Dom_SP_WAR": 9.33,
+      "Dom_RP_WAR": -1.32,
+      "For_Pit_WAR": 6.27,
+      "For_Bat_WAR": 2.79,
+      "SP_ERA": 3.81,
+      "RP_ERA": 5.21,
+      "OBP": 0.3313,
+      "SLG": 0.3534,
+      "Dom_SP_IP_pct": 58.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 14,
+      "one_run_L": 22,
+      "one_run_wpct": 0.389,
+      "top_for_p": [
+        [
+          "후라도",
+          5.88
+        ],
+        [
+          "요키시",
+          0.66
+        ]
+      ],
+      "top_for_b": [
+        [
+          "도슨",
+          1.77
+        ]
+      ],
+      "top_dom": [
+        [
+          "김혜성",
+          6.09
+        ],
+        [
+          "안우진",
+          5.94
+        ],
+        [
+          "이정후",
+          4.36
+        ]
+      ],
+      "rank": 9,
+      "is_po": false
+    },
+    {
+      "year": 2023,
+      "t_code": 11001,
+      "code": "NC",
+      "team": "NC",
+      "W": 75,
+      "L": 67,
+      "Domestic_WAR": 35.1,
+      "Foreign_WAR": 13.74,
+      "Total_WAR": 48.84,
+      "Dom_Bat_WAR": 22.34,
+      "Dom_Bat_Top5": 17.65,
+      "Dom_Bat_Depth": 4.68,
+      "Dom_Pit_WAR": 12.76,
+      "Dom_SP_WAR": 6.82,
+      "Dom_RP_WAR": 5.94,
+      "For_Pit_WAR": 10.2,
+      "For_Bat_WAR": 3.55,
+      "SP_ERA": 3.74,
+      "RP_ERA": 3.97,
+      "OBP": 0.3454,
+      "SLG": 0.387,
+      "Dom_SP_IP_pct": 61.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 16,
+      "one_run_L": 16,
+      "one_run_wpct": 0.5,
+      "top_for_p": [
+        [
+          "페디",
+          7.63
+        ],
+        [
+          "태너",
+          1.81
+        ]
+      ],
+      "top_for_b": [
+        [
+          "마틴",
+          3.55
+        ]
+      ],
+      "top_dom": [
+        [
+          "박민우",
+          4.53
+        ],
+        [
+          "손아섭",
+          4.46
+        ],
+        [
+          "박건우",
+          4.05
+        ]
+      ],
+      "rank": 4,
+      "is_po": true
+    },
+    {
+      "year": 2023,
+      "t_code": 12001,
+      "code": "KT",
+      "team": "KT",
+      "W": 79,
+      "L": 62,
+      "Domestic_WAR": 36.53,
+      "Foreign_WAR": 12.14,
+      "Total_WAR": 48.67,
+      "Dom_Bat_WAR": 17.89,
+      "Dom_Bat_Top5": 14.37,
+      "Dom_Bat_Depth": 3.52,
+      "Dom_Pit_WAR": 18.64,
+      "Dom_SP_WAR": 11.14,
+      "Dom_RP_WAR": 7.5,
+      "For_Pit_WAR": 8.16,
+      "For_Bat_WAR": 3.98,
+      "SP_ERA": 3.65,
+      "RP_ERA": 4.35,
+      "OBP": 0.3376,
+      "SLG": 0.3712,
+      "Dom_SP_IP_pct": 56.9,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 22,
+      "one_run_L": 12,
+      "one_run_wpct": 0.647,
+      "top_for_p": [
+        [
+          "쿠에바스",
+          4.67
+        ],
+        [
+          "벤자민",
+          3.14
+        ]
+      ],
+      "top_for_b": [
+        [
+          "알포드",
+          3.98
+        ]
+      ],
+      "top_dom": [
+        [
+          "고영표",
+          6.05
+        ],
+        [
+          "장성우",
+          3.4
+        ],
+        [
+          "황재균",
+          3.24
+        ]
+      ],
+      "rank": 2,
+      "is_po": true
+    },
+    {
+      "year": 2024,
+      "t_code": 1001,
+      "code": "SS",
+      "team": "삼성",
+      "W": 78,
+      "L": 64,
+      "Domestic_WAR": 34.88,
+      "Foreign_WAR": 10.75,
+      "Total_WAR": 45.63,
+      "Dom_Bat_WAR": 19.06,
+      "Dom_Bat_Top5": 18.92,
+      "Dom_Bat_Depth": 0.14,
+      "Dom_Pit_WAR": 15.82,
+      "Dom_SP_WAR": 8.81,
+      "Dom_RP_WAR": 7.01,
+      "For_Pit_WAR": 9.73,
+      "For_Bat_WAR": 1.02,
+      "SP_ERA": 4.52,
+      "RP_ERA": 4.95,
+      "OBP": 0.3465,
+      "SLG": 0.4279,
+      "Dom_SP_IP_pct": 60.4,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 14,
+      "one_run_L": 15,
+      "one_run_wpct": 0.483,
+      "top_for_p": [
+        [
+          "코너",
+          5.27
+        ],
+        [
+          "레예스",
+          4.47
+        ]
+      ],
+      "top_for_b": [
+        [
+          "디아즈",
+          0.55
+        ]
+      ],
+      "top_dom": [
+        [
+          "구자욱",
+          5.88
+        ],
+        [
+          "원태인",
+          5.22
+        ],
+        [
+          "김지찬",
+          4.11
+        ]
+      ],
+      "rank": 2,
+      "is_po": true
+    },
+    {
+      "year": 2024,
+      "t_code": 2002,
+      "code": "HT",
+      "team": "KIA",
+      "W": 87,
+      "L": 55,
+      "Domestic_WAR": 38.93,
+      "Foreign_WAR": 11.17,
+      "Total_WAR": 50.11,
+      "Dom_Bat_WAR": 25.53,
+      "Dom_Bat_Top5": 17.95,
+      "Dom_Bat_Depth": 7.58,
+      "Dom_Pit_WAR": 13.41,
+      "Dom_SP_WAR": 9.06,
+      "Dom_RP_WAR": 4.35,
+      "For_Pit_WAR": 7.64,
+      "For_Bat_WAR": 3.54,
+      "SP_ERA": 4.0,
+      "RP_ERA": 5.14,
+      "OBP": 0.3695,
+      "SLG": 0.4592,
+      "Dom_SP_IP_pct": 61.0,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 17,
+      "one_run_L": 12,
+      "one_run_wpct": 0.586,
+      "top_for_p": [
+        [
+          "네일",
+          4.31
+        ],
+        [
+          "알드레드",
+          1.2
+        ]
+      ],
+      "top_for_b": [
+        [
+          "소크라테스",
+          3.54
+        ]
+      ],
+      "top_dom": [
+        [
+          "김도영",
+          8.59
+        ],
+        [
+          "양현종",
+          4.34
+        ],
+        [
+          "박찬호",
+          2.87
+        ]
+      ],
+      "rank": 1,
+      "is_po": true
+    },
+    {
+      "year": 2024,
+      "t_code": 3001,
+      "code": "LT",
+      "team": "롯데",
+      "W": 66,
+      "L": 74,
+      "Domestic_WAR": 24.85,
+      "Foreign_WAR": 15.33,
+      "Total_WAR": 40.18,
+      "Dom_Bat_WAR": 14.9,
+      "Dom_Bat_Top5": 13.58,
+      "Dom_Bat_Depth": 1.32,
+      "Dom_Pit_WAR": 9.94,
+      "Dom_SP_WAR": 5.46,
+      "Dom_RP_WAR": 4.48,
+      "For_Pit_WAR": 11.82,
+      "For_Bat_WAR": 3.51,
+      "SP_ERA": 5.05,
+      "RP_ERA": 5.15,
+      "OBP": 0.3519,
+      "SLG": 0.4297,
+      "Dom_SP_IP_pct": 57.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 12,
+      "one_run_L": 20,
+      "one_run_wpct": 0.375,
+      "top_for_p": [
+        [
+          "윌커슨",
+          6.06
+        ],
+        [
+          "반즈",
+          5.77
+        ]
+      ],
+      "top_for_b": [
+        [
+          "레이예스",
+          3.51
+        ]
+      ],
+      "top_dom": [
+        [
+          "박세웅",
+          3.52
+        ],
+        [
+          "윤동희",
+          3.23
+        ],
+        [
+          "고승민",
+          3.18
+        ]
+      ],
+      "rank": 7,
+      "is_po": false
+    },
+    {
+      "year": 2024,
+      "t_code": 5002,
+      "code": "LG",
+      "team": "LG",
+      "W": 76,
+      "L": 66,
+      "Domestic_WAR": 37.19,
+      "Foreign_WAR": 12.24,
+      "Total_WAR": 49.43,
+      "Dom_Bat_WAR": 25.11,
+      "Dom_Bat_Top5": 20.04,
+      "Dom_Bat_Depth": 5.07,
+      "Dom_Pit_WAR": 12.08,
+      "Dom_SP_WAR": 10.13,
+      "Dom_RP_WAR": 1.95,
+      "For_Pit_WAR": 7.01,
+      "For_Bat_WAR": 5.23,
+      "SP_ERA": 4.22,
+      "RP_ERA": 5.23,
+      "OBP": 0.3666,
+      "SLG": 0.4139,
+      "Dom_SP_IP_pct": 55.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 17,
+      "one_run_L": 14,
+      "one_run_wpct": 0.548,
+      "top_for_p": [
+        [
+          "엔스",
+          3.77
+        ],
+        [
+          "켈리",
+          1.85
+        ]
+      ],
+      "top_for_b": [
+        [
+          "오스틴",
+          5.23
+        ]
+      ],
+      "top_dom": [
+        [
+          "홍창기",
+          5.23
+        ],
+        [
+          "박동원",
+          4.54
+        ],
+        [
+          "문보경",
+          4.46
+        ]
+      ],
+      "rank": 3,
+      "is_po": true
+    },
+    {
+      "year": 2024,
+      "t_code": 6002,
+      "code": "OB",
+      "team": "두산",
+      "W": 74,
+      "L": 68,
+      "Domestic_WAR": 36.71,
+      "Foreign_WAR": 8.16,
+      "Total_WAR": 44.87,
+      "Dom_Bat_WAR": 22.51,
+      "Dom_Bat_Top5": 16.71,
+      "Dom_Bat_Depth": 5.8,
+      "Dom_Pit_WAR": 14.19,
+      "Dom_SP_WAR": 6.58,
+      "Dom_RP_WAR": 7.61,
+      "For_Pit_WAR": 4.77,
+      "For_Bat_WAR": 3.38,
+      "SP_ERA": 5.09,
+      "RP_ERA": 4.52,
+      "OBP": 0.3496,
+      "SLG": 0.4242,
+      "Dom_SP_IP_pct": 66.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 16,
+      "one_run_L": 12,
+      "one_run_wpct": 0.571,
+      "top_for_p": [
+        [
+          "브랜든",
+          2.18
+        ],
+        [
+          "발라조빅",
+          1.25
+        ]
+      ],
+      "top_for_b": [
+        [
+          "라모스",
+          1.74
+        ]
+      ],
+      "top_dom": [
+        [
+          "곽빈",
+          4.39
+        ],
+        [
+          "강승호",
+          3.83
+        ],
+        [
+          "양의지",
+          3.31
+        ]
+      ],
+      "rank": 4,
+      "is_po": true
+    },
+    {
+      "year": 2024,
+      "t_code": 7002,
+      "code": "HH",
+      "team": "한화",
+      "W": 66,
+      "L": 76,
+      "Domestic_WAR": 22.99,
+      "Foreign_WAR": 7.65,
+      "Total_WAR": 30.64,
+      "Dom_Bat_WAR": 10.87,
+      "Dom_Bat_Top5": 8.39,
+      "Dom_Bat_Depth": 2.47,
+      "Dom_Pit_WAR": 12.13,
+      "Dom_SP_WAR": 6.9,
+      "Dom_RP_WAR": 5.23,
+      "For_Pit_WAR": 5.45,
+      "For_Bat_WAR": 2.2,
+      "SP_ERA": 4.86,
+      "RP_ERA": 5.2,
+      "OBP": 0.3473,
+      "SLG": 0.398,
+      "Dom_SP_IP_pct": 62.3,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 13,
+      "one_run_L": 19,
+      "one_run_wpct": 0.406,
+      "top_for_p": [
+        [
+          "와이스",
+          2.57
+        ],
+        [
+          "바리아",
+          1.41
+        ]
+      ],
+      "top_for_b": [
+        [
+          "페라자",
+          2.2
+        ]
+      ],
+      "top_dom": [
+        [
+          "류현진",
+          3.84
+        ],
+        [
+          "주현상",
+          2.8
+        ],
+        [
+          "노시환",
+          2.49
+        ]
+      ],
+      "rank": 7,
+      "is_po": false
+    },
+    {
+      "year": 2024,
+      "t_code": 9002,
+      "code": "SK",
+      "team": "SSG",
+      "W": 72,
+      "L": 70,
+      "Domestic_WAR": 21.37,
+      "Foreign_WAR": 11.19,
+      "Total_WAR": 32.57,
+      "Dom_Bat_WAR": 10.58,
+      "Dom_Bat_Top5": 13.68,
+      "Dom_Bat_Depth": -3.1,
+      "Dom_Pit_WAR": 10.8,
+      "Dom_SP_WAR": 6.22,
+      "Dom_RP_WAR": 4.57,
+      "For_Pit_WAR": 6.63,
+      "For_Bat_WAR": 4.56,
+      "SP_ERA": 5.11,
+      "RP_ERA": 5.45,
+      "OBP": 0.3421,
+      "SLG": 0.4204,
+      "Dom_SP_IP_pct": 59.5,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 11,
+      "one_run_L": 6,
+      "one_run_wpct": 0.647,
+      "top_for_p": [
+        [
+          "엘리아스",
+          3.61
+        ],
+        [
+          "앤더슨",
+          3.45
+        ]
+      ],
+      "top_for_b": [
+        [
+          "에레디아",
+          4.56
+        ]
+      ],
+      "top_dom": [
+        [
+          "최정",
+          4.7
+        ],
+        [
+          "박성한",
+          3.72
+        ],
+        [
+          "김광현",
+          2.97
+        ]
+      ],
+      "rank": 5,
+      "is_po": false
+    },
+    {
+      "year": 2024,
+      "t_code": 10001,
+      "code": "WO",
+      "team": "키움",
+      "W": 58,
+      "L": 86,
+      "Domestic_WAR": 12.59,
+      "Foreign_WAR": 13.47,
+      "Total_WAR": 26.06,
+      "Dom_Bat_WAR": 9.92,
+      "Dom_Bat_Top5": 15.52,
+      "Dom_Bat_Depth": -5.6,
+      "Dom_Pit_WAR": 2.67,
+      "Dom_SP_WAR": 3.28,
+      "Dom_RP_WAR": -0.61,
+      "For_Pit_WAR": 10.2,
+      "For_Bat_WAR": 3.27,
+      "SP_ERA": 4.67,
+      "RP_ERA": 6.16,
+      "OBP": 0.3378,
+      "SLG": 0.3826,
+      "Dom_SP_IP_pct": 55.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 12,
+      "one_run_L": 18,
+      "one_run_wpct": 0.4,
+      "top_for_p": [
+        [
+          "후라도",
+          5.8
+        ],
+        [
+          "헤이수스",
+          4.39
+        ]
+      ],
+      "top_for_b": [
+        [
+          "도슨",
+          3.27
+        ]
+      ],
+      "top_dom": [
+        [
+          "송성문",
+          6.33
+        ],
+        [
+          "김혜성",
+          5.33
+        ],
+        [
+          "하영민",
+          2.73
+        ]
+      ],
+      "rank": 10,
+      "is_po": false
+    },
+    {
+      "year": 2024,
+      "t_code": 11001,
+      "code": "NC",
+      "team": "NC",
+      "W": 61,
+      "L": 81,
+      "Domestic_WAR": 25.68,
+      "Foreign_WAR": 12.28,
+      "Total_WAR": 37.96,
+      "Dom_Bat_WAR": 19.02,
+      "Dom_Bat_Top5": 17.4,
+      "Dom_Bat_Depth": 1.62,
+      "Dom_Pit_WAR": 6.66,
+      "Dom_SP_WAR": 5.29,
+      "Dom_RP_WAR": 1.37,
+      "For_Pit_WAR": 8.17,
+      "For_Bat_WAR": 4.11,
+      "SP_ERA": 4.65,
+      "RP_ERA": 5.59,
+      "OBP": 0.3525,
+      "SLG": 0.4278,
+      "Dom_SP_IP_pct": 58.0,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 11,
+      "one_run_L": 17,
+      "one_run_wpct": 0.393,
+      "top_for_p": [
+        [
+          "하트",
+          6.15
+        ],
+        [
+          "카스타노",
+          1.89
+        ]
+      ],
+      "top_for_b": [
+        [
+          "데이비슨",
+          4.11
+        ]
+      ],
+      "top_dom": [
+        [
+          "박민우",
+          4.85
+        ],
+        [
+          "권희동",
+          3.89
+        ],
+        [
+          "김주원",
+          3.87
+        ]
+      ],
+      "rank": 9,
+      "is_po": false
+    },
+    {
+      "year": 2024,
+      "t_code": 12001,
+      "code": "KT",
+      "team": "KT",
+      "W": 72,
+      "L": 70,
+      "Domestic_WAR": 24.2,
+      "Foreign_WAR": 13.83,
+      "Total_WAR": 38.03,
+      "Dom_Bat_WAR": 13.62,
+      "Dom_Bat_Top5": 11.44,
+      "Dom_Bat_Depth": 2.18,
+      "Dom_Pit_WAR": 10.58,
+      "Dom_SP_WAR": 5.53,
+      "Dom_RP_WAR": 5.05,
+      "For_Pit_WAR": 7.12,
+      "For_Bat_WAR": 6.71,
+      "SP_ERA": 5.09,
+      "RP_ERA": 5.19,
+      "OBP": 0.3554,
+      "SLG": 0.4168,
+      "Dom_SP_IP_pct": 56.9,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 22,
+      "one_run_L": 12,
+      "one_run_wpct": 0.647,
+      "top_for_p": [
+        [
+          "쿠에바스",
+          4.41
+        ],
+        [
+          "벤자민",
+          2.71
+        ]
+      ],
+      "top_for_b": [
+        [
+          "로하스",
+          6.71
+        ]
+      ],
+      "top_dom": [
+        [
+          "엄상백",
+          3.39
+        ],
+        [
+          "장성우",
+          3.34
+        ],
+        [
+          "박영현",
+          2.41
+        ]
+      ],
+      "rank": 5,
+      "is_po": false
+    },
+    {
+      "year": 2025,
+      "t_code": 1001,
+      "code": "SS",
+      "team": "삼성",
+      "W": 74,
+      "L": 68,
+      "Domestic_WAR": 36.9,
+      "Foreign_WAR": 16.96,
+      "Total_WAR": 53.86,
+      "Dom_Bat_WAR": 23.82,
+      "Dom_Bat_Top5": 20.51,
+      "Dom_Bat_Depth": 3.3,
+      "Dom_Pit_WAR": 13.09,
+      "Dom_SP_WAR": 8.92,
+      "Dom_RP_WAR": 4.17,
+      "For_Pit_WAR": 11.16,
+      "For_Bat_WAR": 5.8,
+      "SP_ERA": 3.68,
+      "RP_ERA": 4.83,
+      "OBP": 0.3533,
+      "SLG": 0.4266,
+      "Dom_SP_IP_pct": 58.4,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 9,
+      "one_run_L": 17,
+      "one_run_wpct": 0.346,
+      "top_for_p": [
+        [
+          "후라도",
+          7.57
+        ],
+        [
+          "가라비토",
+          2.54
+        ]
+      ],
+      "top_for_b": [
+        [
+          "디아즈",
+          5.8
+        ]
+      ],
+      "top_dom": [
+        [
+          "김성윤",
+          5.5
+        ],
+        [
+          "이재현",
+          5.13
+        ],
+        [
+          "원태인",
+          4.91
+        ]
+      ],
+      "rank": 4,
+      "is_po": true
+    },
+    {
+      "year": 2025,
+      "t_code": 2002,
+      "code": "HT",
+      "team": "KIA",
+      "W": 65,
+      "L": 75,
+      "Domestic_WAR": 20.71,
+      "Foreign_WAR": 13.69,
+      "Total_WAR": 34.4,
+      "Dom_Bat_WAR": 17.74,
+      "Dom_Bat_Top5": 15.76,
+      "Dom_Bat_Depth": 1.98,
+      "Dom_Pit_WAR": 2.97,
+      "Dom_SP_WAR": 0.89,
+      "Dom_RP_WAR": 2.08,
+      "For_Pit_WAR": 10.2,
+      "For_Bat_WAR": 3.49,
+      "SP_ERA": 4.39,
+      "RP_ERA": 5.05,
+      "OBP": 0.3352,
+      "SLG": 0.3989,
+      "Dom_SP_IP_pct": 56.9,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 22,
+      "one_run_L": 24,
+      "one_run_wpct": 0.478,
+      "top_for_p": [
+        [
+          "네일",
+          6.59
+        ],
+        [
+          "올러",
+          3.61
+        ]
+      ],
+      "top_for_b": [
+        [
+          "위즈덤",
+          3.49
+        ]
+      ],
+      "top_dom": [
+        [
+          "박찬호",
+          4.56
+        ],
+        [
+          "최형우",
+          4.37
+        ],
+        [
+          "김호령",
+          2.82
+        ]
+      ],
+      "rank": 8,
+      "is_po": false
+    },
+    {
+      "year": 2025,
+      "t_code": 3001,
+      "code": "LT",
+      "team": "롯데",
+      "W": 66,
+      "L": 72,
+      "Domestic_WAR": 23.09,
+      "Foreign_WAR": 8.93,
+      "Total_WAR": 32.02,
+      "Dom_Bat_WAR": 13.73,
+      "Dom_Bat_Top5": 10.19,
+      "Dom_Bat_Depth": 3.54,
+      "Dom_Pit_WAR": 9.36,
+      "Dom_SP_WAR": 5.22,
+      "Dom_RP_WAR": 4.14,
+      "For_Pit_WAR": 5.72,
+      "For_Bat_WAR": 3.21,
+      "SP_ERA": 4.79,
+      "RP_ERA": 4.77,
+      "OBP": 0.3456,
+      "SLG": 0.3716,
+      "Dom_SP_IP_pct": 61.1,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 16,
+      "one_run_L": 15,
+      "one_run_wpct": 0.516,
+      "top_for_p": [
+        [
+          "데이비슨",
+          3.38
+        ],
+        [
+          "감보아",
+          2.35
+        ]
+      ],
+      "top_for_b": [
+        [
+          "레이예스",
+          3.21
+        ]
+      ],
+      "top_dom": [
+        [
+          "윤동희",
+          3.14
+        ],
+        [
+          "나균안",
+          3.01
+        ],
+        [
+          "유강남",
+          2.09
+        ]
+      ],
+      "rank": 7,
+      "is_po": false
+    },
+    {
+      "year": 2025,
+      "t_code": 5002,
+      "code": "LG",
+      "team": "LG",
+      "W": 85,
+      "L": 56,
+      "Domestic_WAR": 49.23,
+      "Foreign_WAR": 12.61,
+      "Total_WAR": 61.83,
+      "Dom_Bat_WAR": 31.47,
+      "Dom_Bat_Top5": 20.93,
+      "Dom_Bat_Depth": 10.54,
+      "Dom_Pit_WAR": 17.76,
+      "Dom_SP_WAR": 12.22,
+      "Dom_RP_WAR": 5.54,
+      "For_Pit_WAR": 7.74,
+      "For_Bat_WAR": 4.86,
+      "SP_ERA": 3.48,
+      "RP_ERA": 4.29,
+      "OBP": 0.3607,
+      "SLG": 0.4093,
+      "Dom_SP_IP_pct": 59.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 22,
+      "one_run_L": 17,
+      "one_run_wpct": 0.564,
+      "top_for_p": [
+        [
+          "치리노스",
+          5.21
+        ],
+        [
+          "톨허스트",
+          1.31
+        ]
+      ],
+      "top_for_b": [
+        [
+          "오스틴",
+          4.86
+        ]
+      ],
+      "top_dom": [
+        [
+          "박동원",
+          5.12
+        ],
+        [
+          "임찬규",
+          4.9
+        ],
+        [
+          "박해민",
+          4.55
+        ]
+      ],
+      "rank": 1,
+      "is_po": true
+    },
+    {
+      "year": 2025,
+      "t_code": 6002,
+      "code": "OB",
+      "team": "두산",
+      "W": 61,
+      "L": 77,
+      "Domestic_WAR": 24.7,
+      "Foreign_WAR": 12.21,
+      "Total_WAR": 36.91,
+      "Dom_Bat_WAR": 17.32,
+      "Dom_Bat_Top5": 15.11,
+      "Dom_Bat_Depth": 2.21,
+      "Dom_Pit_WAR": 7.37,
+      "Dom_SP_WAR": 6.08,
+      "Dom_RP_WAR": 1.3,
+      "For_Pit_WAR": 7.91,
+      "For_Bat_WAR": 4.3,
+      "SP_ERA": 4.18,
+      "RP_ERA": 4.49,
+      "OBP": 0.3314,
+      "SLG": 0.3833,
+      "Dom_SP_IP_pct": 58.1,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 17,
+      "one_run_L": 23,
+      "one_run_wpct": 0.425,
+      "top_for_p": [
+        [
+          "잭로그",
+          5.34
+        ],
+        [
+          "콜어빈",
+          2.57
+        ]
+      ],
+      "top_for_b": [
+        [
+          "케이브",
+          4.3
+        ]
+      ],
+      "top_dom": [
+        [
+          "양의지",
+          6.79
+        ],
+        [
+          "정수빈",
+          2.83
+        ],
+        [
+          "곽빈",
+          2.01
+        ]
+      ],
+      "rank": 9,
+      "is_po": false
+    },
+    {
+      "year": 2025,
+      "t_code": 7002,
+      "code": "HH",
+      "team": "한화",
+      "W": 83,
+      "L": 57,
+      "Domestic_WAR": 33.21,
+      "Foreign_WAR": 18.11,
+      "Total_WAR": 51.32,
+      "Dom_Bat_WAR": 16.23,
+      "Dom_Bat_Top5": 14.6,
+      "Dom_Bat_Depth": 1.63,
+      "Dom_Pit_WAR": 16.98,
+      "Dom_SP_WAR": 6.93,
+      "Dom_RP_WAR": 10.05,
+      "For_Pit_WAR": 14.33,
+      "For_Bat_WAR": 3.78,
+      "SP_ERA": 3.46,
+      "RP_ERA": 3.69,
+      "OBP": 0.3351,
+      "SLG": 0.3951,
+      "Dom_SP_IP_pct": 52.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 24,
+      "one_run_L": 18,
+      "one_run_wpct": 0.571,
+      "top_for_p": [
+        [
+          "폰세",
+          8.38
+        ],
+        [
+          "와이스",
+          5.95
+        ]
+      ],
+      "top_for_b": [
+        [
+          "리베라토",
+          2.0
+        ]
+      ],
+      "top_dom": [
+        [
+          "노시환",
+          4.88
+        ],
+        [
+          "류현진",
+          4.03
+        ],
+        [
+          "최재훈",
+          3.23
+        ]
+      ],
+      "rank": 2,
+      "is_po": true
+    },
+    {
+      "year": 2025,
+      "t_code": 9002,
+      "code": "SK",
+      "team": "SSG",
+      "W": 75,
+      "L": 65,
+      "Domestic_WAR": 30.81,
+      "Foreign_WAR": 14.15,
+      "Total_WAR": 44.97,
+      "Dom_Bat_WAR": 11.73,
+      "Dom_Bat_Top5": 12.66,
+      "Dom_Bat_Depth": -0.93,
+      "Dom_Pit_WAR": 19.08,
+      "Dom_SP_WAR": 6.33,
+      "Dom_RP_WAR": 12.75,
+      "For_Pit_WAR": 10.78,
+      "For_Bat_WAR": 3.37,
+      "SP_ERA": 4.01,
+      "RP_ERA": 2.97,
+      "OBP": 0.3297,
+      "SLG": 0.376,
+      "Dom_SP_IP_pct": 62.7,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 19,
+      "one_run_L": 19,
+      "one_run_wpct": 0.5,
+      "top_for_p": [
+        [
+          "앤더슨",
+          6.54
+        ],
+        [
+          "화이트",
+          4.24
+        ]
+      ],
+      "top_for_b": [
+        [
+          "에레디아",
+          3.54
+        ]
+      ],
+      "top_dom": [
+        [
+          "박성한",
+          5.28
+        ],
+        [
+          "조병현",
+          3.37
+        ],
+        [
+          "노경은",
+          3.13
+        ]
+      ],
+      "rank": 3,
+      "is_po": true
+    },
+    {
+      "year": 2025,
+      "t_code": 10001,
+      "code": "WO",
+      "team": "키움",
+      "W": 47,
+      "L": 93,
+      "Domestic_WAR": -0.96,
+      "Foreign_WAR": 4.6,
+      "Total_WAR": 3.63,
+      "Dom_Bat_WAR": 8.4,
+      "Dom_Bat_Top5": 13.51,
+      "Dom_Bat_Depth": -5.11,
+      "Dom_Pit_WAR": -9.36,
+      "Dom_SP_WAR": -1.53,
+      "Dom_RP_WAR": -7.83,
+      "For_Pit_WAR": 5.84,
+      "For_Bat_WAR": -1.25,
+      "SP_ERA": 5.04,
+      "RP_ERA": 6.17,
+      "OBP": 0.3117,
+      "SLG": 0.3595,
+      "Dom_SP_IP_pct": 68.9,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 18,
+      "one_run_L": 12,
+      "one_run_wpct": 0.6,
+      "top_for_p": [
+        [
+          "알칸타라",
+          3.0
+        ],
+        [
+          "로젠버그",
+          1.79
+        ]
+      ],
+      "top_for_b": [
+        [
+          "카디네스",
+          -0.23
+        ]
+      ],
+      "top_dom": [
+        [
+          "송성문",
+          8.58
+        ],
+        [
+          "이주형",
+          2.93
+        ],
+        [
+          "하영민",
+          1.41
+        ]
+      ],
+      "rank": 10,
+      "is_po": false
+    },
+    {
+      "year": 2025,
+      "t_code": 11001,
+      "code": "NC",
+      "team": "NC",
+      "W": 71,
+      "L": 67,
+      "Domestic_WAR": 25.78,
+      "Foreign_WAR": 9.47,
+      "Total_WAR": 35.26,
+      "Dom_Bat_WAR": 20.79,
+      "Dom_Bat_Top5": 19.62,
+      "Dom_Bat_Depth": 1.17,
+      "Dom_Pit_WAR": 4.99,
+      "Dom_SP_WAR": 1.76,
+      "Dom_RP_WAR": 3.24,
+      "For_Pit_WAR": 6.76,
+      "For_Bat_WAR": 2.72,
+      "SP_ERA": 4.82,
+      "RP_ERA": 4.88,
+      "OBP": 0.3443,
+      "SLG": 0.3994,
+      "Dom_SP_IP_pct": 49.1,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 16,
+      "one_run_L": 16,
+      "one_run_wpct": 0.5,
+      "top_for_p": [
+        [
+          "라일리",
+          4.34
+        ],
+        [
+          "로건",
+          2.41
+        ]
+      ],
+      "top_for_b": [
+        [
+          "데이비슨",
+          2.72
+        ]
+      ],
+      "top_dom": [
+        [
+          "김주원",
+          6.33
+        ],
+        [
+          "박민우",
+          4.38
+        ],
+        [
+          "김형준",
+          3.27
+        ]
+      ],
+      "rank": 5,
+      "is_po": false
+    },
+    {
+      "year": 2025,
+      "t_code": 12001,
+      "code": "KT",
+      "team": "KT",
+      "W": 71,
+      "L": 68,
+      "Domestic_WAR": 31.31,
+      "Foreign_WAR": 5.83,
+      "Total_WAR": 37.15,
+      "Dom_Bat_WAR": 15.07,
+      "Dom_Bat_Top5": 13.58,
+      "Dom_Bat_Depth": 1.49,
+      "Dom_Pit_WAR": 16.24,
+      "Dom_SP_WAR": 11.18,
+      "Dom_RP_WAR": 5.06,
+      "For_Pit_WAR": 4.17,
+      "For_Bat_WAR": 1.66,
+      "SP_ERA": 3.94,
+      "RP_ERA": 4.35,
+      "OBP": 0.3373,
+      "SLG": 0.369,
+      "Dom_SP_IP_pct": 60.0,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 18,
+      "one_run_L": 20,
+      "one_run_wpct": 0.474,
+      "top_for_p": [
+        [
+          "헤이수스",
+          2.47
+        ],
+        [
+          "패트릭",
+          1.33
+        ]
+      ],
+      "top_for_b": [
+        [
+          "로하스",
+          1.21
+        ]
+      ],
+      "top_dom": [
+        [
+          "안현민",
+          6.77
+        ],
+        [
+          "고영표",
+          4.17
+        ],
+        [
+          "소형준",
+          3.72
+        ]
+      ],
+      "rank": 5,
+      "is_po": false
+    },
+    {
+      "year": 2026,
+      "t_code": 1001,
+      "code": "SS",
+      "team": "삼성",
+      "W": 83,
+      "L": 58,
+      "Domestic_WAR": 37.45,
+      "Foreign_WAR": 13.78,
+      "Total_WAR": 51.23,
+      "Dom_Bat_WAR": 19.85,
+      "Dom_Bat_Top5": 15.3,
+      "Dom_Bat_Depth": 4.55,
+      "Dom_Pit_WAR": 17.6,
+      "Dom_SP_WAR": 8.5,
+      "Dom_RP_WAR": 9.09,
+      "For_Pit_WAR": 9.29,
+      "For_Bat_WAR": 4.49,
+      "SP_ERA": 4.41,
+      "RP_ERA": 4.09,
+      "OBP": 0.3619,
+      "SLG": 0.4142,
+      "Dom_SP_IP_pct": 58.8,
+      "Dom_RP_IP_pct": 93.3,
+      "one_run_W": 22,
+      "one_run_L": 12,
+      "one_run_wpct": 0.647,
+      "top_for_p": [
+        [
+          "후라도",
+          4.11
+        ],
+        [
+          "페덱",
+          2.81
+        ]
+      ],
+      "top_for_b": [
+        [
+          "디아즈",
+          4.49
+        ]
+      ],
+      "top_dom": [
+        [
+          "구자욱",
+          5.6
+        ],
+        [
+          "원태인",
+          3.36
+        ],
+        [
+          "류지혁",
+          3.1
+        ]
+      ],
+      "rank": 2,
+      "is_po": true
+    },
+    {
+      "year": 2026,
+      "t_code": 2002,
+      "code": "HT",
+      "team": "KIA",
+      "W": 79,
+      "L": 63,
+      "Domestic_WAR": 34.76,
+      "Foreign_WAR": 16.45,
+      "Total_WAR": 51.21,
+      "Dom_Bat_WAR": 25.25,
+      "Dom_Bat_Top5": 21.63,
+      "Dom_Bat_Depth": 3.62,
+      "Dom_Pit_WAR": 9.51,
+      "Dom_SP_WAR": 4.08,
+      "Dom_RP_WAR": 5.43,
+      "For_Pit_WAR": 13.14,
+      "For_Bat_WAR": 3.31,
+      "SP_ERA": 4.23,
+      "RP_ERA": 4.38,
+      "OBP": 0.3471,
+      "SLG": 0.4345,
+      "Dom_SP_IP_pct": 44.8,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 17,
+      "one_run_L": 19,
+      "one_run_wpct": 0.472,
+      "top_for_p": [
+        [
+          "네일",
+          5.78
+        ],
+        [
+          "올러",
+          5.72
+        ]
+      ],
+      "top_for_b": [
+        [
+          "카스트로",
+          2.96
+        ]
+      ],
+      "top_dom": [
+        [
+          "김도영",
+          8.92
+        ],
+        [
+          "나성범",
+          4.46
+        ],
+        [
+          "한준수",
+          3.12
+        ]
+      ],
+      "rank": 3,
+      "is_po": true
+    },
+    {
+      "year": 2026,
+      "t_code": 3001,
+      "code": "LT",
+      "team": "롯데",
+      "W": 64,
+      "L": 77,
+      "Domestic_WAR": 22.19,
+      "Foreign_WAR": 11.88,
+      "Total_WAR": 34.07,
+      "Dom_Bat_WAR": 7.5,
+      "Dom_Bat_Top5": 9.82,
+      "Dom_Bat_Depth": -2.32,
+      "Dom_Pit_WAR": 14.69,
+      "Dom_SP_WAR": 10.52,
+      "Dom_RP_WAR": 4.18,
+      "For_Pit_WAR": 7.12,
+      "For_Bat_WAR": 4.76,
+      "SP_ERA": 4.57,
+      "RP_ERA": 5.06,
+      "OBP": 0.3341,
+      "SLG": 0.3985,
+      "Dom_SP_IP_pct": 61.7,
+      "Dom_RP_IP_pct": 90.3,
+      "one_run_W": 9,
+      "one_run_L": 17,
+      "one_run_wpct": 0.346,
+      "top_for_p": [
+        [
+          "로드리게스",
+          4.01
+        ],
+        [
+          "비슬리",
+          2.95
+        ]
+      ],
+      "top_for_b": [
+        [
+          "레이예스",
+          4.76
+        ]
+      ],
+      "top_dom": [
+        [
+          "나균안",
+          4.0
+        ],
+        [
+          "김진욱",
+          3.6
+        ],
+        [
+          "전민재",
+          2.9
+        ]
+      ],
+      "rank": 7,
+      "is_po": false
+    },
+    {
+      "year": 2026,
+      "t_code": 5002,
+      "code": "LG",
+      "team": "LG",
+      "W": 78,
+      "L": 65,
+      "Domestic_WAR": 25.72,
+      "Foreign_WAR": 15.01,
+      "Total_WAR": 40.72,
+      "Dom_Bat_WAR": 16.17,
+      "Dom_Bat_Top5": 13.21,
+      "Dom_Bat_Depth": 2.96,
+      "Dom_Pit_WAR": 9.54,
+      "Dom_SP_WAR": 5.97,
+      "Dom_RP_WAR": 3.57,
+      "For_Pit_WAR": 6.61,
+      "For_Bat_WAR": 8.39,
+      "SP_ERA": 4.66,
+      "RP_ERA": 5.0,
+      "OBP": 0.351,
+      "SLG": 0.4014,
+      "Dom_SP_IP_pct": 53.7,
+      "Dom_RP_IP_pct": 95.4,
+      "one_run_W": 23,
+      "one_run_L": 18,
+      "one_run_wpct": 0.561,
+      "top_for_p": [
+        [
+          "톨허스트",
+          3.04
+        ],
+        [
+          "웰스",
+          1.73
+        ]
+      ],
+      "top_for_b": [
+        [
+          "오스틴",
+          8.39
+        ]
+      ],
+      "top_dom": [
+        [
+          "박해민",
+          3.75
+        ],
+        [
+          "임찬규",
+          3.49
+        ],
+        [
+          "송찬의",
+          3.13
+        ]
+      ],
+      "rank": 4,
+      "is_po": true
+    },
+    {
+      "year": 2026,
+      "t_code": 6002,
+      "code": "OB",
+      "team": "두산",
+      "W": 73,
+      "L": 66,
+      "Domestic_WAR": 32.92,
+      "Foreign_WAR": 11.65,
+      "Total_WAR": 44.57,
+      "Dom_Bat_WAR": 17.62,
+      "Dom_Bat_Top5": 15.77,
+      "Dom_Bat_Depth": 1.85,
+      "Dom_Pit_WAR": 15.3,
+      "Dom_SP_WAR": 10.21,
+      "Dom_RP_WAR": 5.1,
+      "For_Pit_WAR": 9.02,
+      "For_Bat_WAR": 2.64,
+      "SP_ERA": 3.59,
+      "RP_ERA": 4.22,
+      "OBP": 0.3392,
+      "SLG": 0.3922,
+      "Dom_SP_IP_pct": 58.9,
+      "Dom_RP_IP_pct": 90.4,
+      "one_run_W": 14,
+      "one_run_L": 18,
+      "one_run_wpct": 0.438,
+      "top_for_p": [
+        [
+          "벤자민",
+          4.69
+        ],
+        [
+          "잭로그",
+          2.86
+        ]
+      ],
+      "top_for_b": [
+        [
+          "세베리노",
+          1.34
+        ]
+      ],
+      "top_dom": [
+        [
+          "곽빈",
+          6.59
+        ],
+        [
+          "박찬호",
+          3.85
+        ],
+        [
+          "박준순",
+          3.52
+        ]
+      ],
+      "rank": 5,
+      "is_po": true
+    },
+    {
+      "year": 2026,
+      "t_code": 7002,
+      "code": "HH",
+      "team": "한화",
+      "W": 57,
+      "L": 83,
+      "Domestic_WAR": 20.59,
+      "Foreign_WAR": 12.89,
+      "Total_WAR": 33.48,
+      "Dom_Bat_WAR": 16.82,
+      "Dom_Bat_Top5": 14.8,
+      "Dom_Bat_Depth": 2.02,
+      "Dom_Pit_WAR": 3.76,
+      "Dom_SP_WAR": 4.86,
+      "Dom_RP_WAR": -1.09,
+      "For_Pit_WAR": 7.53,
+      "For_Bat_WAR": 5.36,
+      "SP_ERA": 4.96,
+      "RP_ERA": 5.67,
+      "OBP": 0.3502,
+      "SLG": 0.4261,
+      "Dom_SP_IP_pct": 47.9,
+      "Dom_RP_IP_pct": 96.3,
+      "one_run_W": 9,
+      "one_run_L": 22,
+      "one_run_wpct": 0.29,
+      "top_for_p": [
+        [
+          "화이트",
+          3.75
+        ],
+        [
+          "왕옌청",
+          2.68
+        ]
+      ],
+      "top_for_b": [
+        [
+          "페라자",
+          5.36
+        ]
+      ],
+      "top_dom": [
+        [
+          "노시환",
+          4.27
+        ],
+        [
+          "허인서",
+          3.63
+        ],
+        [
+          "류현진",
+          3.24
+        ]
+      ],
+      "rank": 9,
+      "is_po": false
+    },
+    {
+      "year": 2026,
+      "t_code": 9002,
+      "code": "SK",
+      "team": "SSG",
+      "W": 65,
+      "L": 74,
+      "Domestic_WAR": 23.43,
+      "Foreign_WAR": 7.83,
+      "Total_WAR": 31.26,
+      "Dom_Bat_WAR": 15.93,
+      "Dom_Bat_Top5": 15.99,
+      "Dom_Bat_Depth": -0.05,
+      "Dom_Pit_WAR": 7.49,
+      "Dom_SP_WAR": 4.05,
+      "Dom_RP_WAR": 3.44,
+      "For_Pit_WAR": 5.75,
+      "For_Bat_WAR": 2.08,
+      "SP_ERA": 5.22,
+      "RP_ERA": 5.09,
+      "OBP": 0.3369,
+      "SLG": 0.399,
+      "Dom_SP_IP_pct": 54.6,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 19,
+      "one_run_L": 16,
+      "one_run_wpct": 0.543,
+      "top_for_p": [
+        [
+          "아빌라",
+          4.91
+        ],
+        [
+          "화이트",
+          0.66
+        ]
+      ],
+      "top_for_b": [
+        [
+          "에레디아",
+          2.15
+        ]
+      ],
+      "top_dom": [
+        [
+          "박성한",
+          6.98
+        ],
+        [
+          "정준재",
+          2.97
+        ],
+        [
+          "김민준",
+          2.94
+        ]
+      ],
+      "rank": 6,
+      "is_po": false
+    },
+    {
+      "year": 2026,
+      "t_code": 10001,
+      "code": "WO",
+      "team": "키움",
+      "W": 50,
+      "L": 90,
+      "Domestic_WAR": 3.84,
+      "Foreign_WAR": 6.44,
+      "Total_WAR": 10.28,
+      "Dom_Bat_WAR": 3.85,
+      "Dom_Bat_Top5": 7.38,
+      "Dom_Bat_Depth": -3.53,
+      "Dom_Pit_WAR": -0.01,
+      "Dom_SP_WAR": 5.17,
+      "Dom_RP_WAR": -5.18,
+      "For_Pit_WAR": 3.75,
+      "For_Bat_WAR": 2.69,
+      "SP_ERA": 4.57,
+      "RP_ERA": 6.32,
+      "OBP": 0.3231,
+      "SLG": 0.3607,
+      "Dom_SP_IP_pct": 69.5,
+      "Dom_RP_IP_pct": 91.3,
+      "one_run_W": 14,
+      "one_run_L": 15,
+      "one_run_wpct": 0.483,
+      "top_for_p": [
+        [
+          "알칸타라",
+          3.65
+        ],
+        [
+          "로젠버그",
+          0.31
+        ]
+      ],
+      "top_for_b": [
+        [
+          "데이비슨",
+          1.94
+        ]
+      ],
+      "top_dom": [
+        [
+          "서건창",
+          3.46
+        ],
+        [
+          "안우진",
+          2.82
+        ],
+        [
+          "하영민",
+          1.87
+        ]
+      ],
+      "rank": 10,
+      "is_po": false
+    },
+    {
+      "year": 2026,
+      "t_code": 11001,
+      "code": "NC",
+      "team": "NC",
+      "W": 64,
+      "L": 78,
+      "Domestic_WAR": 23.3,
+      "Foreign_WAR": 10.98,
+      "Total_WAR": 34.29,
+      "Dom_Bat_WAR": 20.34,
+      "Dom_Bat_Top5": 17.98,
+      "Dom_Bat_Depth": 2.36,
+      "Dom_Pit_WAR": 2.97,
+      "Dom_SP_WAR": 4.11,
+      "Dom_RP_WAR": -1.15,
+      "For_Pit_WAR": 10.57,
+      "For_Bat_WAR": 0.42,
+      "SP_ERA": 4.45,
+      "RP_ERA": 5.44,
+      "OBP": 0.349,
+      "SLG": 0.4006,
+      "Dom_SP_IP_pct": 40.0,
+      "Dom_RP_IP_pct": 100.0,
+      "one_run_W": 20,
+      "one_run_L": 20,
+      "one_run_wpct": 0.5,
+      "top_for_p": [
+        [
+          "라일리",
+          5.36
+        ],
+        [
+          "테일러",
+          2.25
+        ]
+      ],
+      "top_for_b": [
+        [
+          "데이비슨",
+          0.7
+        ]
+      ],
+      "top_dom": [
+        [
+          "박민우",
+          5.37
+        ],
+        [
+          "김주원",
+          5.32
+        ],
+        [
+          "구창모",
+          3.28
+        ]
+      ],
+      "rank": 7,
+      "is_po": false
+    },
+    {
+      "year": 2026,
+      "t_code": 12001,
+      "code": "KT",
+      "team": "KT",
+      "W": 90,
+      "L": 49,
+      "Domestic_WAR": 42.94,
+      "Foreign_WAR": 16.08,
+      "Total_WAR": 59.02,
+      "Dom_Bat_WAR": 22.09,
+      "Dom_Bat_Top5": 17.13,
+      "Dom_Bat_Depth": 4.95,
+      "Dom_Pit_WAR": 20.86,
+      "Dom_SP_WAR": 14.72,
+      "Dom_RP_WAR": 6.14,
+      "For_Pit_WAR": 9.15,
+      "For_Bat_WAR": 6.92,
+      "SP_ERA": 3.67,
+      "RP_ERA": 4.96,
+      "OBP": 0.3674,
+      "SLG": 0.4155,
+      "Dom_SP_IP_pct": 60.7,
+      "Dom_RP_IP_pct": 85.6,
+      "one_run_W": 20,
+      "one_run_L": 10,
+      "one_run_wpct": 0.667,
+      "top_for_p": [
+        [
+          "로건",
+          2.75
+        ],
+        [
+          "대니엘",
+          2.44
+        ]
+      ],
+      "top_for_b": [
+        [
+          "힐리어드",
+          6.92
+        ]
+      ],
+      "top_dom": [
+        [
+          "최원준",
+          7.5
+        ],
+        [
+          "고영표",
+          6.06
+        ],
+        [
+          "소형준",
+          4.52
+        ]
+      ],
+      "rank": 1,
+      "is_po": true
+    }
+  ],
+  "reg_dom": {
+    "r2": 0.8098,
+    "intercept": 45.376,
+    "slopes": {
+      "Domestic_WAR": 0.901
+    },
+    "std_betas": {
+      "Domestic_WAR": 0.9
+    }
+  },
+  "reg_for": {
+    "r2": 0.2819,
+    "intercept": 52.146,
+    "slopes": {
+      "Foreign_WAR": 1.612
+    },
+    "std_betas": {
+      "Foreign_WAR": 0.531
+    }
+  },
+  "reg_both": {
+    "r2": 0.8322,
+    "intercept": 41.668,
+    "slopes": {
+      "Domestic_WAR": 0.828,
+      "Foreign_WAR": 0.506
+    },
+    "std_betas": {
+      "Domestic_WAR": 0.826,
+      "Foreign_WAR": 0.167
+    }
+  },
+  "reg_5way": {
+    "r2": 0.8532,
+    "intercept": 45.429,
+    "slopes": {
+      "Dom_Bat_WAR": 0.669,
+      "Dom_SP_WAR": 0.644,
+      "Dom_RP_WAR": 1.206,
+      "For_Pit_WAR": 0.279,
+      "For_Bat_WAR": 0.695
+    },
+    "std_betas": {
+      "Dom_Bat_WAR": 0.392,
+      "Dom_SP_WAR": 0.202,
+      "Dom_RP_WAR": 0.473,
+      "For_Pit_WAR": 0.068,
+      "For_Bat_WAR": 0.139
+    }
+  },
+  "one_run_flips": [
+    [
+      "삼성",
+      2025,
+      2026,
+      9,
+      17,
+      0.346,
+      22,
+      12,
+      0.647,
+      0.301
+    ],
+    [
+      "한화",
+      2025,
+      2026,
+      24,
+      18,
+      0.571,
+      9,
+      22,
+      0.29,
+      -0.281
+    ],
+    [
+      "키움",
+      2024,
+      2025,
+      12,
+      18,
+      0.4,
+      18,
+      12,
+      0.6,
+      0.2
+    ],
+    [
+      "KT",
+      2025,
+      2026,
+      18,
+      20,
+      0.474,
+      20,
+      10,
+      0.667,
+      0.193
+    ],
+    [
+      "한화",
+      2023,
+      2024,
+      17,
+      12,
+      0.586,
+      13,
+      19,
+      0.406,
+      -0.18
+    ],
+    [
+      "KT",
+      2024,
+      2025,
+      22,
+      12,
+      0.647,
+      18,
+      20,
+      0.474,
+      -0.173
+    ],
+    [
+      "롯데",
+      2025,
+      2026,
+      16,
+      15,
+      0.516,
+      9,
+      17,
+      0.346,
+      -0.17
+    ],
+    [
+      "KIA",
+      2023,
+      2024,
+      15,
+      21,
+      0.417,
+      17,
+      12,
+      0.586,
+      0.169
+    ],
+    [
+      "한화",
+      2024,
+      2025,
+      13,
+      19,
+      0.406,
+      24,
+      18,
+      0.571,
+      0.165
+    ],
+    [
+      "SSG",
+      2024,
+      2025,
+      11,
+      6,
+      0.647,
+      19,
+      19,
+      0.5,
+      -0.147
+    ]
+  ]
+}

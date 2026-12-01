@@ -1,0 +1,1623 @@
+{
+  "abs_geom_and_ball_restitution": {
+    "2023": {
+      "sz_top_ft": 3.4448,
+      "sz_bot_ft": 1.5291,
+      "sz_height_cm": 58.39,
+      "sz_top_cm": 105.0,
+      "sz_bot_cm": 46.61,
+      "pitches_per_pa": 3.898,
+      "hr_per_bip_pct": 2.32,
+      "2b_per_bip_pct": 5.59,
+      "sac_bunts": 673,
+      "sac_bunt_per_g": 0.93
+    },
+    "2024": {
+      "sz_top_ft": 3.3738,
+      "sz_bot_ft": 1.6549,
+      "sz_height_cm": 52.39,
+      "sz_top_cm": 102.83,
+      "sz_bot_cm": 50.44,
+      "pitches_per_pa": 3.888,
+      "hr_per_bip_pct": 3.6,
+      "2b_per_bip_pct": 5.97,
+      "sac_bunts": 482,
+      "sac_bunt_per_g": 0.67
+    },
+    "2025": {
+      "sz_top_ft": 3.3309,
+      "sz_bot_ft": 1.6156,
+      "sz_height_cm": 52.29,
+      "sz_top_cm": 101.53,
+      "sz_bot_cm": 49.24,
+      "pitches_per_pa": 3.88,
+      "hr_per_bip_pct": 3.1,
+      "2b_per_bip_pct": 5.83,
+      "sac_bunts": 594,
+      "sac_bunt_per_g": 0.82
+    },
+    "2026": {
+      "sz_top_ft": 3.3288,
+      "sz_bot_ft": 1.6144,
+      "sz_height_cm": 52.25,
+      "sz_top_cm": 101.46,
+      "sz_bot_cm": 49.21,
+      "pitches_per_pa": 3.895,
+      "hr_per_bip_pct": 3.51,
+      "2b_per_bip_pct": 5.8,
+      "sac_bunts": 590,
+      "sac_bunt_per_g": 0.82
+    }
+  },
+  "game_duration_yearly": {
+    "2023": {
+      "games": 718,
+      "avg_min": 197.6,
+      "med_min": 193.0,
+      "one_run_share_pct": 24.0,
+      "blowout_5plus_pct": 29.1
+    },
+    "2024": {
+      "games": 720,
+      "avg_min": 194.4,
+      "med_min": 190.0,
+      "one_run_share_pct": 20.1,
+      "blowout_5plus_pct": 35.8
+    },
+    "2025": {
+      "games": 719,
+      "avg_min": 186.9,
+      "med_min": 184.0,
+      "one_run_share_pct": 25.3,
+      "blowout_5plus_pct": 31.3
+    },
+    "2026": {
+      "games": 720,
+      "avg_min": 190.2,
+      "med_min": 187.0,
+      "one_run_share_pct": 23.3,
+      "blowout_5plus_pct": 36.9
+    }
+  },
+  "temperature_scoring_effect": {
+    "r_temp_runs": 0.084,
+    "p_temp_runs": 7.1e-06,
+    "bins": {
+      "<18°C (초봄·가을)": {
+        "games": 373,
+        "avg_runs": 9.17
+      },
+      "18–24°C (쾌적)": {
+        "games": 775,
+        "avg_runs": 9.71
+      },
+      "24–29°C (초여름)": {
+        "games": 994,
+        "avg_runs": 10.04
+      },
+      "29°C+ (폭염)": {
+        "games": 737,
+        "avg_runs": 10.24
+      }
+    }
+  },
+  "monthly_league_curve_2023_2026": {
+    "3": {
+      "games": 91,
+      "r_per_g": 10.48,
+      "hr_per_g": 1.86,
+      "ff_v50": 143.1,
+      "zone_pct": 43.53,
+      "bb_pct": 10.23,
+      "k_pct": 19.59,
+      "woba": 0.331
+    },
+    "4": {
+      "games": 477,
+      "r_per_g": 9.44,
+      "hr_per_g": 1.52,
+      "ff_v50": 143.2,
+      "zone_pct": 44.7,
+      "bb_pct": 9.68,
+      "k_pct": 19.27,
+      "woba": 0.319
+    },
+    "5": {
+      "games": 494,
+      "r_per_g": 9.63,
+      "hr_per_g": 1.64,
+      "ff_v50": 143.35,
+      "zone_pct": 45.07,
+      "bb_pct": 9.29,
+      "k_pct": 18.83,
+      "woba": 0.32
+    },
+    "6": {
+      "games": 480,
+      "r_per_g": 9.84,
+      "hr_per_g": 1.7,
+      "ff_v50": 143.74,
+      "zone_pct": 45.16,
+      "bb_pct": 9.33,
+      "k_pct": 18.6,
+      "woba": 0.327
+    },
+    "7": {
+      "games": 382,
+      "r_per_g": 10.23,
+      "hr_per_g": 1.82,
+      "ff_v50": 144.17,
+      "zone_pct": 44.76,
+      "bb_pct": 8.93,
+      "k_pct": 18.86,
+      "woba": 0.327
+    },
+    "8": {
+      "games": 445,
+      "r_per_g": 10.28,
+      "hr_per_g": 1.87,
+      "ff_v50": 144.17,
+      "zone_pct": 45.38,
+      "bb_pct": 8.72,
+      "k_pct": 18.75,
+      "woba": 0.329
+    },
+    "9": {
+      "games": 403,
+      "r_per_g": 9.96,
+      "hr_per_g": 1.73,
+      "ff_v50": 144.1,
+      "zone_pct": 44.92,
+      "bb_pct": 8.9,
+      "k_pct": 19.24,
+      "woba": 0.326
+    },
+    "10": {
+      "games": 108,
+      "r_per_g": 9.67,
+      "hr_per_g": 1.62,
+      "ff_v50": 143.38,
+      "zone_pct": 46.54,
+      "bb_pct": 9.02,
+      "k_pct": 17.85,
+      "woba": 0.319
+    }
+  },
+  "arm_slot_yearly": {
+    "2023": {
+      "Submarine/Sidearm (<5.0ft)": {
+        "share_pct": 10.41,
+        "n_pitchers_200p": 24,
+        "woba": 0.328,
+        "k_pct": 15.7,
+        "bb_pct": 7.9,
+        "hr_pct": 1.83,
+        "whiff_pct": 17.9,
+        "rv100": -0.354
+      },
+      "Low-3/4 (5.0–5.6ft)": {
+        "share_pct": 20.79,
+        "n_pitchers_200p": 44,
+        "woba": 0.316,
+        "k_pct": 17.4,
+        "bb_pct": 9.4,
+        "hr_pct": 1.66,
+        "whiff_pct": 20.7,
+        "rv100": -0.137
+      },
+      "Mid-3/4 (5.6–6.1ft)": {
+        "share_pct": 56.66,
+        "n_pitchers_200p": 110,
+        "woba": 0.311,
+        "k_pct": 18.1,
+        "bb_pct": 9.2,
+        "hr_pct": 1.61,
+        "whiff_pct": 20.7,
+        "rv100": 0.15
+      },
+      "High Overhand (≥6.1ft)": {
+        "share_pct": 12.14,
+        "n_pitchers_200p": 24,
+        "woba": 0.313,
+        "k_pct": 18.0,
+        "bb_pct": 9.4,
+        "hr_pct": 1.57,
+        "whiff_pct": 20.7,
+        "rv100": -0.102
+      }
+    },
+    "2024": {
+      "Submarine/Sidearm (<5.0ft)": {
+        "share_pct": 7.72,
+        "n_pitchers_200p": 21,
+        "woba": 0.354,
+        "k_pct": 17.8,
+        "bb_pct": 7.8,
+        "hr_pct": 2.92,
+        "whiff_pct": 20.1,
+        "rv100": -0.418
+      },
+      "Low-3/4 (5.0–5.6ft)": {
+        "share_pct": 23.82,
+        "n_pitchers_200p": 54,
+        "woba": 0.334,
+        "k_pct": 19.0,
+        "bb_pct": 9.8,
+        "hr_pct": 2.51,
+        "whiff_pct": 21.4,
+        "rv100": 0.061
+      },
+      "Mid-3/4 (5.6–6.1ft)": {
+        "share_pct": 54.38,
+        "n_pitchers_200p": 121,
+        "woba": 0.338,
+        "k_pct": 18.6,
+        "bb_pct": 9.3,
+        "hr_pct": 2.43,
+        "whiff_pct": 21.4,
+        "rv100": -0.039
+      },
+      "High Overhand (≥6.1ft)": {
+        "share_pct": 14.08,
+        "n_pitchers_200p": 23,
+        "woba": 0.321,
+        "k_pct": 20.3,
+        "bb_pct": 8.1,
+        "hr_pct": 2.56,
+        "whiff_pct": 22.2,
+        "rv100": 0.366
+      }
+    },
+    "2025": {
+      "Submarine/Sidearm (<5.0ft)": {
+        "share_pct": 5.31,
+        "n_pitchers_200p": 10,
+        "woba": 0.341,
+        "k_pct": 17.3,
+        "bb_pct": 8.3,
+        "hr_pct": 2.46,
+        "whiff_pct": 21.3,
+        "rv100": -0.269
+      },
+      "Low-3/4 (5.0–5.6ft)": {
+        "share_pct": 21.86,
+        "n_pitchers_200p": 48,
+        "woba": 0.327,
+        "k_pct": 18.5,
+        "bb_pct": 9.3,
+        "hr_pct": 2.2,
+        "whiff_pct": 21.3,
+        "rv100": -0.24
+      },
+      "Mid-3/4 (5.6–6.1ft)": {
+        "share_pct": 57.85,
+        "n_pitchers_200p": 119,
+        "woba": 0.319,
+        "k_pct": 19.6,
+        "bb_pct": 9.3,
+        "hr_pct": 2.14,
+        "whiff_pct": 21.8,
+        "rv100": 0.019
+      },
+      "High Overhand (≥6.1ft)": {
+        "share_pct": 14.97,
+        "n_pitchers_200p": 24,
+        "woba": 0.301,
+        "k_pct": 22.2,
+        "bb_pct": 8.3,
+        "hr_pct": 1.82,
+        "whiff_pct": 23.7,
+        "rv100": 0.471
+      }
+    },
+    "2026": {
+      "Submarine/Sidearm (<5.0ft)": {
+        "share_pct": 4.79,
+        "n_pitchers_200p": 13,
+        "woba": 0.332,
+        "k_pct": 19.5,
+        "bb_pct": 7.8,
+        "hr_pct": 2.69,
+        "whiff_pct": 21.0,
+        "rv100": -0.11
+      },
+      "Low-3/4 (5.0–5.6ft)": {
+        "share_pct": 23.88,
+        "n_pitchers_200p": 58,
+        "woba": 0.333,
+        "k_pct": 19.4,
+        "bb_pct": 9.5,
+        "hr_pct": 2.21,
+        "whiff_pct": 22.2,
+        "rv100": -0.082
+      },
+      "Mid-3/4 (5.6–6.1ft)": {
+        "share_pct": 54.51,
+        "n_pitchers_200p": 111,
+        "woba": 0.33,
+        "k_pct": 18.8,
+        "bb_pct": 9.4,
+        "hr_pct": 2.49,
+        "whiff_pct": 21.5,
+        "rv100": -0.068
+      },
+      "High Overhand (≥6.1ft)": {
+        "share_pct": 16.82,
+        "n_pitchers_200p": 35,
+        "woba": 0.316,
+        "k_pct": 21.6,
+        "bb_pct": 9.3,
+        "hr_pct": 2.32,
+        "whiff_pct": 23.4,
+        "rv100": 0.41
+      }
+    }
+  },
+  "arm_slot_pitch_matrix_abs": {
+    "Submarine/Sidearm (<5.0ft)": {
+      "FF": {
+        "n": 13930,
+        "rv100": -0.52,
+        "whiff_pct": 15.1
+      },
+      "SI": {
+        "n": 5619,
+        "rv100": 0.197,
+        "whiff_pct": 12.2
+      },
+      "FC": {
+        "n": 1197,
+        "rv100": 0.248,
+        "whiff_pct": 21.2
+      },
+      "SL": {
+        "n": 4950,
+        "rv100": -0.332,
+        "whiff_pct": 23.9
+      },
+      "ST": {
+        "n": 565,
+        "rv100": 0.992,
+        "whiff_pct": 26.9
+      },
+      "FO": {
+        "n": 1485,
+        "rv100": -1.146,
+        "whiff_pct": 20.2
+      },
+      "CH": {
+        "n": 7275,
+        "rv100": -0.343,
+        "whiff_pct": 31.3
+      },
+      "CU": {
+        "n": 4384,
+        "rv100": -0.087,
+        "whiff_pct": 25.4
+      }
+    },
+    "Low-3/4 (5.0–5.6ft)": {
+      "FF": {
+        "n": 63905,
+        "rv100": -0.297,
+        "whiff_pct": 15.2
+      },
+      "SI": {
+        "n": 13652,
+        "rv100": 0.245,
+        "whiff_pct": 13.1
+      },
+      "FC": {
+        "n": 8477,
+        "rv100": 0.537,
+        "whiff_pct": 21.7
+      },
+      "SL": {
+        "n": 29975,
+        "rv100": 0.281,
+        "whiff_pct": 29.5
+      },
+      "ST": {
+        "n": 2529,
+        "rv100": 0.577,
+        "whiff_pct": 31.5
+      },
+      "FO": {
+        "n": 9298,
+        "rv100": 0.027,
+        "whiff_pct": 31.7
+      },
+      "CH": {
+        "n": 16318,
+        "rv100": -0.281,
+        "whiff_pct": 29.0
+      },
+      "CU": {
+        "n": 9552,
+        "rv100": -0.731,
+        "whiff_pct": 26.5
+      }
+    },
+    "Mid-3/4 (5.6–6.1ft)": {
+      "FF": {
+        "n": 155590,
+        "rv100": -0.128,
+        "whiff_pct": 14.9
+      },
+      "SI": {
+        "n": 21143,
+        "rv100": 0.095,
+        "whiff_pct": 12.3
+      },
+      "FC": {
+        "n": 15665,
+        "rv100": 0.076,
+        "whiff_pct": 21.2
+      },
+      "SL": {
+        "n": 75205,
+        "rv100": 0.193,
+        "whiff_pct": 28.9
+      },
+      "ST": {
+        "n": 7229,
+        "rv100": 0.952,
+        "whiff_pct": 32.2
+      },
+      "FO": {
+        "n": 31508,
+        "rv100": -0.133,
+        "whiff_pct": 29.7
+      },
+      "CH": {
+        "n": 30897,
+        "rv100": 0.129,
+        "whiff_pct": 29.0
+      },
+      "CU": {
+        "n": 30923,
+        "rv100": -0.485,
+        "whiff_pct": 25.1
+      }
+    },
+    "High Overhand (≥6.1ft)": {
+      "FF": {
+        "n": 42446,
+        "rv100": 0.342,
+        "whiff_pct": 17.0
+      },
+      "SI": {
+        "n": 5918,
+        "rv100": -0.168,
+        "whiff_pct": 11.5
+      },
+      "FC": {
+        "n": 6551,
+        "rv100": 0.909,
+        "whiff_pct": 23.0
+      },
+      "SL": {
+        "n": 18611,
+        "rv100": 0.557,
+        "whiff_pct": 29.3
+      },
+      "ST": {
+        "n": 1211,
+        "rv100": 0.499,
+        "whiff_pct": 30.3
+      },
+      "FO": {
+        "n": 9643,
+        "rv100": 0.442,
+        "whiff_pct": 32.6
+      },
+      "CH": {
+        "n": 7036,
+        "rv100": 0.664,
+        "whiff_pct": 31.3
+      },
+      "CU": {
+        "n": 9879,
+        "rv100": 0.276,
+        "whiff_pct": 28.6
+      }
+    }
+  },
+  "velocity_deadzone_reversal": {
+    "n_total_ff_seasons": 430,
+    "corr_v50_rv": 0.082,
+    "corr_resid_ivb_rv": 0.068,
+    "corr_resid_ivb_whiff": 0.154,
+    "slow_elite_ride": {
+      "n": 64,
+      "avg_v50": 140.84,
+      "avg_ivb": 19.3,
+      "avg_rv100": -0.48,
+      "avg_whiff": 13.5,
+      "examples": [
+        "김재윤",
+        "김재웅",
+        "손동현",
+        "박윤성",
+        "오원석"
+      ]
+    },
+    "fast_dead_zone": {
+      "n": 49,
+      "avg_v50": 147.94,
+      "avg_ivb": 14.01,
+      "avg_rv100": -0.261,
+      "avg_whiff": 16.1,
+      "examples": [
+        "김서현",
+        "벨라스케즈",
+        "윤성빈",
+        "김태훈",
+        "이민석"
+      ]
+    }
+  },
+  "foreign_vs_domestic_pitchers": {
+    "2023": {
+      "Foreign": {
+        "total_ip_share_pct": 23.9,
+        "sp_ip_share_pct": 39.5,
+        "war_share_pct": 39.9,
+        "era": 3.44,
+        "sp_era": 3.44,
+        "k_pct": 20.0,
+        "bb_pct": 6.5,
+        "ff_v50": 144.85,
+        "st_pct": 0.0,
+        "fc_pct": 12.72,
+        "si_pct": 10.26,
+        "whiff_pct": 21.5
+      },
+      "Domestic": {
+        "total_ip_share_pct": 76.1,
+        "sp_ip_share_pct": 60.5,
+        "war_share_pct": 60.1,
+        "era": 4.36,
+        "sp_era": 4.24,
+        "k_pct": 17.1,
+        "bb_pct": 9.9,
+        "ff_v50": 142.36,
+        "st_pct": 0.0,
+        "fc_pct": 1.88,
+        "si_pct": 5.41,
+        "whiff_pct": 20.1
+      }
+    },
+    "2024": {
+      "Foreign": {
+        "total_ip_share_pct": 23.8,
+        "sp_ip_share_pct": 41.0,
+        "war_share_pct": 42.0,
+        "era": 3.99,
+        "sp_era": 3.99,
+        "k_pct": 22.5,
+        "bb_pct": 6.6,
+        "ff_v50": 146.1,
+        "st_pct": 0.0,
+        "fc_pct": 9.54,
+        "si_pct": 9.6,
+        "whiff_pct": 23.1
+      },
+      "Domestic": {
+        "total_ip_share_pct": 76.2,
+        "sp_ip_share_pct": 59.0,
+        "war_share_pct": 58.0,
+        "era": 5.23,
+        "sp_era": 5.16,
+        "k_pct": 17.9,
+        "bb_pct": 9.9,
+        "ff_v50": 142.51,
+        "st_pct": 0.0,
+        "fc_pct": 2.7,
+        "si_pct": 4.51,
+        "whiff_pct": 20.9
+      }
+    },
+    "2025": {
+      "Foreign": {
+        "total_ip_share_pct": 24.9,
+        "sp_ip_share_pct": 41.3,
+        "war_share_pct": 46.2,
+        "era": 3.39,
+        "sp_era": 3.39,
+        "k_pct": 23.5,
+        "bb_pct": 7.3,
+        "ff_v50": 147.08,
+        "st_pct": 2.73,
+        "fc_pct": 5.97,
+        "si_pct": 10.8,
+        "whiff_pct": 23.6
+      },
+      "Domestic": {
+        "total_ip_share_pct": 75.1,
+        "sp_ip_share_pct": 58.7,
+        "war_share_pct": 53.8,
+        "era": 4.63,
+        "sp_era": 4.67,
+        "k_pct": 18.5,
+        "bb_pct": 9.7,
+        "ff_v50": 143.34,
+        "st_pct": 0.09,
+        "fc_pct": 3.18,
+        "si_pct": 5.7,
+        "whiff_pct": 21.4
+      }
+    },
+    "2026": {
+      "Foreign": {
+        "total_ip_share_pct": 29.2,
+        "sp_ip_share_pct": 45.2,
+        "war_share_pct": 44.6,
+        "era": 4.23,
+        "sp_era": 4.15,
+        "k_pct": 20.9,
+        "bb_pct": 7.3,
+        "ff_v50": 146.19,
+        "st_pct": 10.54,
+        "fc_pct": 11.55,
+        "si_pct": 10.23,
+        "whiff_pct": 22.7
+      },
+      "Domestic": {
+        "total_ip_share_pct": 70.8,
+        "sp_ip_share_pct": 54.8,
+        "war_share_pct": 55.4,
+        "era": 4.86,
+        "sp_era": 4.62,
+        "k_pct": 18.9,
+        "bb_pct": 10.2,
+        "ff_v50": 144.28,
+        "st_pct": 2.14,
+        "fc_pct": 4.29,
+        "si_pct": 7.7,
+        "whiff_pct": 21.7
+      }
+    }
+  },
+  "foreign_vs_domestic_batters": {
+    "2023": {
+      "Foreign": {
+        "pa_share_pct": 9.1,
+        "hr_share_pct": 15.4,
+        "war_share_pct": 12.4,
+        "ops": 0.795,
+        "iso": 0.158,
+        "bb_pct": 8.7,
+        "k_pct": 17.5,
+        "chase_pct": 31.4,
+        "whiff_pct": 21.0
+      },
+      "Domestic": {
+        "pa_share_pct": 90.9,
+        "hr_share_pct": 84.6,
+        "war_share_pct": 87.6,
+        "ops": 0.704,
+        "iso": 0.106,
+        "bb_pct": 9.2,
+        "k_pct": 17.8,
+        "chase_pct": 27.4,
+        "whiff_pct": 20.4
+      }
+    },
+    "2024": {
+      "Foreign": {
+        "pa_share_pct": 9.8,
+        "hr_share_pct": 16.7,
+        "war_share_pct": 18.0,
+        "ops": 0.919,
+        "iso": 0.214,
+        "bb_pct": 8.9,
+        "k_pct": 16.6,
+        "chase_pct": 32.8,
+        "whiff_pct": 21.4
+      },
+      "Domestic": {
+        "pa_share_pct": 90.2,
+        "hr_share_pct": 83.3,
+        "war_share_pct": 82.0,
+        "ops": 0.756,
+        "iso": 0.135,
+        "bb_pct": 9.2,
+        "k_pct": 19.1,
+        "chase_pct": 29.3,
+        "whiff_pct": 21.4
+      }
+    },
+    "2025": {
+      "Foreign": {
+        "pa_share_pct": 9.9,
+        "hr_share_pct": 20.8,
+        "war_share_pct": 15.3,
+        "ops": 0.857,
+        "iso": 0.214,
+        "bb_pct": 9.0,
+        "k_pct": 19.0,
+        "chase_pct": 33.5,
+        "whiff_pct": 23.6
+      },
+      "Domestic": {
+        "pa_share_pct": 90.1,
+        "hr_share_pct": 79.2,
+        "war_share_pct": 84.7,
+        "ops": 0.713,
+        "iso": 0.118,
+        "bb_pct": 9.2,
+        "k_pct": 19.7,
+        "chase_pct": 29.4,
+        "whiff_pct": 21.7
+      }
+    },
+    "2026": {
+      "Foreign": {
+        "pa_share_pct": 10.8,
+        "hr_share_pct": 19.8,
+        "war_share_pct": 19.9,
+        "ops": 0.888,
+        "iso": 0.214,
+        "bb_pct": 9.6,
+        "k_pct": 18.7,
+        "chase_pct": 33.1,
+        "whiff_pct": 23.6
+      },
+      "Domestic": {
+        "pa_share_pct": 89.2,
+        "hr_share_pct": 80.2,
+        "war_share_pct": 80.1,
+        "ops": 0.734,
+        "iso": 0.127,
+        "bb_pct": 9.4,
+        "k_pct": 19.6,
+        "chase_pct": 28.8,
+        "whiff_pct": 21.8
+      }
+    }
+  },
+  "pitcher_archetypes": {
+    "Cluster_0": {
+      "n": 232,
+      "share_2023": 35.5,
+      "share_2026": 36.7,
+      "v50": 144.1,
+      "rel_z": 5.76,
+      "ff": 47.9,
+      "sifc": 3.7,
+      "slst": 32.8,
+      "foch": 11.1,
+      "cu": 4.6,
+      "woba": 0.329,
+      "k_pct": 19.3,
+      "bb_pct": 10.4,
+      "re_100pa": -0.4,
+      "examples_2026": [
+        "전상현",
+        "김정우",
+        "김재윤",
+        "김택연"
+      ]
+    },
+    "Cluster_1": {
+      "n": 66,
+      "share_2023": 9.0,
+      "share_2026": 17.1,
+      "v50": 143.5,
+      "rel_z": 5.64,
+      "ff": 7.8,
+      "sifc": 52.8,
+      "slst": 18.8,
+      "foch": 14.1,
+      "cu": 6.4,
+      "woba": 0.314,
+      "k_pct": 18.6,
+      "bb_pct": 8.2,
+      "re_100pa": 0.46,
+      "examples_2026": [
+        "아빌라",
+        "대니엘",
+        "벤자민",
+        "곽도규"
+      ]
+    },
+    "Cluster_2": {
+      "n": 153,
+      "share_2023": 29.0,
+      "share_2026": 23.4,
+      "v50": 142.3,
+      "rel_z": 5.72,
+      "ff": 47.7,
+      "sifc": 4.2,
+      "slst": 12.2,
+      "foch": 32.0,
+      "cu": 4.0,
+      "woba": 0.323,
+      "k_pct": 18.7,
+      "bb_pct": 9.2,
+      "re_100pa": 0.43,
+      "examples_2026": [
+        "이태양",
+        "박정민",
+        "조병현",
+        "이승민"
+      ]
+    },
+    "Cluster_3": {
+      "n": 16,
+      "share_2023": 5.2,
+      "share_2026": 1.3,
+      "v50": 133.2,
+      "rel_z": 3.13,
+      "ff": 23.8,
+      "sifc": 27.8,
+      "slst": 10.9,
+      "foch": 16.6,
+      "cu": 20.9,
+      "woba": 0.328,
+      "k_pct": 16.1,
+      "bb_pct": 5.9,
+      "re_100pa": -0.06,
+      "examples_2026": [
+        "고영표",
+        "우규민"
+      ]
+    },
+    "Cluster_4": {
+      "n": 150,
+      "share_2023": 21.3,
+      "share_2026": 21.5,
+      "v50": 144.4,
+      "rel_z": 5.78,
+      "ff": 45.1,
+      "sifc": 9.8,
+      "slst": 14.9,
+      "foch": 13.3,
+      "cu": 17.0,
+      "woba": 0.325,
+      "k_pct": 19.2,
+      "bb_pct": 9.2,
+      "re_100pa": -0.09,
+      "examples_2026": [
+        "곽빈",
+        "라일리",
+        "페덱",
+        "타카다"
+      ]
+    }
+  },
+  "hitter_archetypes": {
+    "Cluster_0": {
+      "n": 93,
+      "share_2023": 18.1,
+      "share_2026": 21.9,
+      "woba": 0.315,
+      "iso": 0.112,
+      "bb_pct": 6.4,
+      "k_pct": 16.7,
+      "chase_pct": 35.0,
+      "z_swing_pct": 68.2,
+      "whiff_pct": 19.6,
+      "examples_2026": [
+        "레이예스",
+        "카스트로",
+        "박준순",
+        "천재환"
+      ]
+    },
+    "Cluster_1": {
+      "n": 81,
+      "share_2023": 10.6,
+      "share_2026": 22.9,
+      "woba": 0.335,
+      "iso": 0.182,
+      "bb_pct": 9.1,
+      "k_pct": 25.9,
+      "chase_pct": 31.4,
+      "z_swing_pct": 70.7,
+      "whiff_pct": 29.2,
+      "examples_2026": [
+        "최정",
+        "힐리어드",
+        "나성범",
+        "데이비슨"
+      ]
+    },
+    "Cluster_2": {
+      "n": 108,
+      "share_2023": 33.0,
+      "share_2026": 27.1,
+      "woba": 0.354,
+      "iso": 0.171,
+      "bb_pct": 10.8,
+      "k_pct": 17.9,
+      "chase_pct": 26.4,
+      "z_swing_pct": 65.2,
+      "whiff_pct": 20.8,
+      "examples_2026": [
+        "오스틴",
+        "구자욱",
+        "김도영",
+        "안현민"
+      ]
+    },
+    "Cluster_3": {
+      "n": 107,
+      "share_2023": 38.3,
+      "share_2026": 28.1,
+      "woba": 0.33,
+      "iso": 0.088,
+      "bb_pct": 10.4,
+      "k_pct": 12.6,
+      "chase_pct": 24.6,
+      "z_swing_pct": 60.3,
+      "whiff_pct": 13.2,
+      "examples_2026": [
+        "최원준",
+        "박성한",
+        "박민우",
+        "한준수"
+      ]
+    }
+  },
+  "count_optimal_pitch_2026": {
+    "behind_counts": {
+      "CH": {
+        "n": 3827,
+        "usage_pct": 6.3,
+        "rv100": -0.36,
+        "zone_pct": 44.0
+      },
+      "CU": {
+        "n": 1913,
+        "usage_pct": 3.1,
+        "rv100": -0.915,
+        "zone_pct": 45.2
+      },
+      "FC": {
+        "n": 4721,
+        "usage_pct": 7.7,
+        "rv100": 0.789,
+        "zone_pct": 53.0
+      },
+      "FF": {
+        "n": 29105,
+        "usage_pct": 47.7,
+        "rv100": -0.266,
+        "zone_pct": 52.8
+      },
+      "FO": {
+        "n": 3682,
+        "usage_pct": 6.0,
+        "rv100": -0.545,
+        "zone_pct": 42.6
+      },
+      "SI": {
+        "n": 5755,
+        "usage_pct": 9.4,
+        "rv100": 0.58,
+        "zone_pct": 55.2
+      },
+      "SL": {
+        "n": 10316,
+        "usage_pct": 16.9,
+        "rv100": -0.207,
+        "zone_pct": 47.5
+      },
+      "ST": {
+        "n": 1747,
+        "usage_pct": 2.9,
+        "rv100": 0.914,
+        "zone_pct": 48.0
+      }
+    },
+    "two_strike_kill": {
+      "CH": {
+        "n": 6093,
+        "usage_pct": 9.5,
+        "rv100": -0.03,
+        "whiff_pct": 25.5,
+        "chase_pct": 48.9
+      },
+      "CU": {
+        "n": 5053,
+        "usage_pct": 7.9,
+        "rv100": 0.495,
+        "whiff_pct": 26.0,
+        "chase_pct": 43.9
+      },
+      "FC": {
+        "n": 2924,
+        "usage_pct": 4.6,
+        "rv100": 1.464,
+        "whiff_pct": 19.3,
+        "chase_pct": 45.3
+      },
+      "FF": {
+        "n": 23718,
+        "usage_pct": 37.1,
+        "rv100": -0.598,
+        "whiff_pct": 15.4,
+        "chase_pct": 39.4
+      },
+      "FO": {
+        "n": 7245,
+        "usage_pct": 11.3,
+        "rv100": 0.313,
+        "whiff_pct": 26.6,
+        "chase_pct": 47.7
+      },
+      "SI": {
+        "n": 4152,
+        "usage_pct": 6.5,
+        "rv100": -0.135,
+        "whiff_pct": 13.5,
+        "chase_pct": 38.8
+      },
+      "SL": {
+        "n": 10884,
+        "usage_pct": 17.0,
+        "rv100": 0.641,
+        "whiff_pct": 26.2,
+        "chase_pct": 45.5
+      },
+      "ST": {
+        "n": 3867,
+        "usage_pct": 6.0,
+        "rv100": 1.574,
+        "whiff_pct": 26.9,
+        "chase_pct": 45.5
+      }
+    }
+  },
+  "high_leverage_2026": {
+    "High-Leverage (7-9회 ≤2점차)": {
+      "pitches": 35070,
+      "ff_v50": 145.32,
+      "ff_pct": 43.3,
+      "st_pct": 1.9,
+      "fo_pct": 11.7,
+      "whiff_pct": 23.3,
+      "woba": 0.339,
+      "k_pct": 19.7,
+      "bb_pct": 12.0
+    },
+    "Normal/Other": {
+      "pitches": 186460,
+      "ff_v50": 144.63,
+      "ff_pct": 39.2,
+      "st_pct": 5.0,
+      "fo_pct": 7.8,
+      "whiff_pct": 21.7,
+      "woba": 0.326,
+      "k_pct": 19.4,
+      "bb_pct": 8.9
+    }
+  },
+  "inning_architecture_2023_2026": {
+    "2023": {
+      "sp_ip_per_gs": 5.67,
+      "pure_rp_ip_share_pct": 33.3,
+      "top_closer_save_share_pct": 74.9,
+      "avg_pitchers_with_save_per_team": 4.8,
+      "closer_ip_per_g": 1.025,
+      "sp_150_plus": 14,
+      "sp_170_plus": 9
+    },
+    "2024": {
+      "sp_ip_per_gs": 5.48,
+      "pure_rp_ip_share_pct": 33.2,
+      "top_closer_save_share_pct": 71.4,
+      "avg_pitchers_with_save_per_team": 5.0,
+      "closer_ip_per_g": 1.039,
+      "sp_150_plus": 16,
+      "sp_170_plus": 6
+    },
+    "2025": {
+      "sp_ip_per_gs": 5.66,
+      "pure_rp_ip_share_pct": 32.4,
+      "top_closer_save_share_pct": 74.8,
+      "avg_pitchers_with_save_per_team": 4.7,
+      "closer_ip_per_g": 1.032,
+      "sp_150_plus": 17,
+      "sp_170_plus": 8
+    },
+    "2026": {
+      "sp_ip_per_gs": 5.56,
+      "pure_rp_ip_share_pct": 32.1,
+      "top_closer_save_share_pct": 62.4,
+      "avg_pitchers_with_save_per_team": 5.7,
+      "closer_ip_per_g": 1.041,
+      "sp_150_plus": 11,
+      "sp_170_plus": 3
+    }
+  },
+  "first_pitch_hunting_2026": {
+    "0-0 In-Zone Swing": {
+      "pa": 10844,
+      "woba": 0.326,
+      "ba": 0.292,
+      "slg": 0.456,
+      "hr_pct": 3.21,
+      "k_pct": 15.9,
+      "bb_pct": 2.5
+    },
+    "0-0 In-Zone Take (0-1)": {
+      "pa": 15766,
+      "woba": 0.279,
+      "ba": 0.241,
+      "slg": 0.348,
+      "hr_pct": 1.97,
+      "k_pct": 25.8,
+      "bb_pct": 5.1
+    },
+    "0-0 Out-of-Zone Swing (Chase)": {
+      "pa": 4369,
+      "woba": 0.283,
+      "ba": 0.251,
+      "slg": 0.37,
+      "hr_pct": 1.97,
+      "k_pct": 22.7,
+      "bb_pct": 4.1
+    },
+    "0-0 Out-of-Zone Take (1-0)": {
+      "pa": 25752,
+      "woba": 0.367,
+      "ba": 0.279,
+      "slg": 0.426,
+      "hr_pct": 2.41,
+      "k_pct": 16.5,
+      "bb_pct": 15.5
+    },
+    "0-0 All Swing": {
+      "pa": 15213,
+      "woba": 0.314,
+      "ba": 0.28,
+      "slg": 0.432,
+      "hr_pct": 2.85,
+      "k_pct": 17.9,
+      "bb_pct": 3.0
+    },
+    "0-0 All Take": {
+      "pa": 41518,
+      "woba": 0.333,
+      "ba": 0.263,
+      "slg": 0.393,
+      "hr_pct": 2.24,
+      "k_pct": 20.0,
+      "bb_pct": 11.5
+    }
+  },
+  "kbo_re24_matrix_2023_2026": {
+    "0Out_Empty": {
+      "n": 53004,
+      "re24": 0.556,
+      "prob_score_pct": 29.0
+    },
+    "0Out_1B": {
+      "n": 15144,
+      "re24": 0.977,
+      "prob_score_pct": 45.5
+    },
+    "0Out_2B": {
+      "n": 2664,
+      "re24": 1.217,
+      "prob_score_pct": 66.0
+    },
+    "0Out_1B+2B": {
+      "n": 3971,
+      "re24": 1.6,
+      "prob_score_pct": 65.6
+    },
+    "0Out_3B": {
+      "n": 345,
+      "re24": 1.51,
+      "prob_score_pct": 87.2
+    },
+    "0Out_1B+3B": {
+      "n": 1295,
+      "re24": 1.87,
+      "prob_score_pct": 87.5
+    },
+    "0Out_2B+3B": {
+      "n": 618,
+      "re24": 2.159,
+      "prob_score_pct": 89.8
+    },
+    "0Out_Loaded": {
+      "n": 1065,
+      "re24": 2.506,
+      "prob_score_pct": 88.5
+    },
+    "1Out_Empty": {
+      "n": 36242,
+      "re24": 0.29,
+      "prob_score_pct": 16.7
+    },
+    "1Out_1B": {
+      "n": 17314,
+      "re24": 0.573,
+      "prob_score_pct": 28.8
+    },
+    "1Out_2B": {
+      "n": 5930,
+      "re24": 0.778,
+      "prob_score_pct": 43.8
+    },
+    "1Out_1B+2B": {
+      "n": 7048,
+      "re24": 1.067,
+      "prob_score_pct": 46.7
+    },
+    "1Out_3B": {
+      "n": 1743,
+      "re24": 1.058,
+      "prob_score_pct": 71.9
+    },
+    "1Out_1B+3B": {
+      "n": 2869,
+      "re24": 1.281,
+      "prob_score_pct": 66.9
+    },
+    "1Out_2B+3B": {
+      "n": 1856,
+      "re24": 1.535,
+      "prob_score_pct": 72.5
+    },
+    "1Out_Loaded": {
+      "n": 2733,
+      "re24": 1.783,
+      "prob_score_pct": 71.4
+    },
+    "2Out_Empty": {
+      "n": 27650,
+      "re24": 0.109,
+      "prob_score_pct": 7.2
+    },
+    "2Out_1B": {
+      "n": 17225,
+      "re24": 0.243,
+      "prob_score_pct": 13.6
+    },
+    "2Out_2B": {
+      "n": 6938,
+      "re24": 0.363,
+      "prob_score_pct": 24.4
+    },
+    "2Out_1B+2B": {
+      "n": 8829,
+      "re24": 0.49,
+      "prob_score_pct": 25.2
+    },
+    "2Out_3B": {
+      "n": 2955,
+      "re24": 0.4,
+      "prob_score_pct": 28.1
+    },
+    "2Out_1B+3B": {
+      "n": 4143,
+      "re24": 0.548,
+      "prob_score_pct": 29.8
+    },
+    "2Out_2B+3B": {
+      "n": 1741,
+      "re24": 0.651,
+      "prob_score_pct": 30.0
+    },
+    "2Out_Loaded": {
+      "n": 3497,
+      "re24": 0.89,
+      "prob_score_pct": 36.9
+    }
+  },
+  "bunt_roi_kbo": {
+    "0Out_1B_to_1Out_2B": {
+      "before_re24": 0.977,
+      "after_re24": 0.778,
+      "delta_re24": -0.199,
+      "before_prob": 45.5,
+      "after_prob": 43.8,
+      "delta_prob": -1.7,
+      "n_sac_bunts_4yr": 1453
+    },
+    "0Out_1B2B_to_1Out_2B3B": {
+      "before_re24": 1.6,
+      "after_re24": 1.535,
+      "delta_re24": -0.065,
+      "before_prob": 65.6,
+      "after_prob": 72.5,
+      "delta_prob": 6.9,
+      "n_sac_bunts_4yr": 516
+    }
+  },
+  "positional_hierarchy_2023_2026": {
+    "C": {
+      "pa_4yr": 25043,
+      "avg": 0.247,
+      "obp": 0.325,
+      "slg": 0.371,
+      "ops_4yr": 0.695,
+      "ops_2026": 0.709,
+      "iso": 0.123,
+      "hr_per_600pa": 13.6,
+      "war_per_600pa": 2.3,
+      "def_war_per_600pa": -0.0
+    },
+    "1B": {
+      "pa_4yr": 25779,
+      "avg": 0.266,
+      "obp": 0.341,
+      "slg": 0.44,
+      "ops_4yr": 0.781,
+      "ops_2026": 0.819,
+      "iso": 0.174,
+      "hr_per_600pa": 21.4,
+      "war_per_600pa": 1.61,
+      "def_war_per_600pa": -0.08
+    },
+    "2B": {
+      "pa_4yr": 28219,
+      "avg": 0.265,
+      "obp": 0.342,
+      "slg": 0.356,
+      "ops_4yr": 0.698,
+      "ops_2026": 0.684,
+      "iso": 0.091,
+      "hr_per_600pa": 6.1,
+      "war_per_600pa": 1.95,
+      "def_war_per_600pa": -0.13
+    },
+    "3B": {
+      "pa_4yr": 24692,
+      "avg": 0.27,
+      "obp": 0.347,
+      "slg": 0.421,
+      "ops_4yr": 0.768,
+      "ops_2026": 0.789,
+      "iso": 0.15,
+      "hr_per_600pa": 16.7,
+      "war_per_600pa": 2.67,
+      "def_war_per_600pa": 0.0
+    },
+    "SS": {
+      "pa_4yr": 28347,
+      "avg": 0.263,
+      "obp": 0.338,
+      "slg": 0.372,
+      "ops_4yr": 0.71,
+      "ops_2026": 0.715,
+      "iso": 0.11,
+      "hr_per_600pa": 9.8,
+      "war_per_600pa": 2.65,
+      "def_war_per_600pa": 0.04
+    },
+    "LF": {
+      "pa_4yr": 31014,
+      "avg": 0.272,
+      "obp": 0.347,
+      "slg": 0.404,
+      "ops_4yr": 0.751,
+      "ops_2026": 0.765,
+      "iso": 0.131,
+      "hr_per_600pa": 13.3,
+      "war_per_600pa": 1.82,
+      "def_war_per_600pa": -0.08
+    },
+    "CF": {
+      "pa_4yr": 28945,
+      "avg": 0.267,
+      "obp": 0.341,
+      "slg": 0.378,
+      "ops_4yr": 0.719,
+      "ops_2026": 0.738,
+      "iso": 0.11,
+      "hr_per_600pa": 9.0,
+      "war_per_600pa": 2.11,
+      "def_war_per_600pa": 0.17
+    },
+    "RF": {
+      "pa_4yr": 23724,
+      "avg": 0.282,
+      "obp": 0.364,
+      "slg": 0.427,
+      "ops_4yr": 0.791,
+      "ops_2026": 0.807,
+      "iso": 0.145,
+      "hr_per_600pa": 14.9,
+      "war_per_600pa": 2.65,
+      "def_war_per_600pa": -0.07
+    },
+    "DH": {
+      "pa_4yr": 10286,
+      "avg": 0.289,
+      "obp": 0.365,
+      "slg": 0.44,
+      "ops_4yr": 0.805,
+      "ops_2026": 0.781,
+      "iso": 0.151,
+      "hr_per_600pa": 16.3,
+      "war_per_600pa": 2.2,
+      "def_war_per_600pa": -0.15
+    }
+  },
+  "all_stadiums_pf_2023_2026": {
+    "고척 (키움)": {
+      "games": 288,
+      "R_PF": 86.3,
+      "HR_PF": 80.9,
+      "2B_PF": 95.6,
+      "LHB_HR_idx": 89.8,
+      "RHB_HR_idx": 73.6,
+      "LHB_2B_idx": 103.3
+    },
+    "광주 (KIA)": {
+      "games": 288,
+      "R_PF": 94.5,
+      "HR_PF": 99.8,
+      "2B_PF": 99.7,
+      "LHB_HR_idx": 132.0,
+      "RHB_HR_idx": 93.2,
+      "LHB_2B_idx": 104.7
+    },
+    "대구 라팍 (삼성)": {
+      "games": 288,
+      "R_PF": 111.1,
+      "HR_PF": 155.8,
+      "2B_PF": 99.6,
+      "LHB_HR_idx": 157.2,
+      "RHB_HR_idx": 146.4,
+      "LHB_2B_idx": 94.1
+    },
+    "대전 구구장 (23-24)": {
+      "games": 144,
+      "R_PF": 99.6,
+      "HR_PF": 97.4,
+      "2B_PF": 93.0,
+      "LHB_HR_idx": 94.1,
+      "RHB_HR_idx": 93.1,
+      "LHB_2B_idx": 90.7
+    },
+    "대전 신구장 (25-26)": {
+      "games": 144,
+      "R_PF": 112.8,
+      "HR_PF": 90.2,
+      "2B_PF": 115.9,
+      "LHB_HR_idx": 76.2,
+      "RHB_HR_idx": 114.1,
+      "LHB_2B_idx": 122.3
+    },
+    "문학 (SSG)": {
+      "games": 288,
+      "R_PF": 103.3,
+      "HR_PF": 148.4,
+      "2B_PF": 81.6,
+      "LHB_HR_idx": 130.9,
+      "RHB_HR_idx": 141.1,
+      "LHB_2B_idx": 82.7
+    },
+    "사직 (롯데)": {
+      "games": 288,
+      "R_PF": 113.4,
+      "HR_PF": 81.6,
+      "2B_PF": 124.1,
+      "LHB_HR_idx": 77.8,
+      "RHB_HR_idx": 73.5,
+      "LHB_2B_idx": 119.3
+    },
+    "수원 (KT)": {
+      "games": 288,
+      "R_PF": 105.9,
+      "HR_PF": 98.7,
+      "2B_PF": 104.2,
+      "LHB_HR_idx": 95.0,
+      "RHB_HR_idx": 89.7,
+      "LHB_2B_idx": 105.2
+    },
+    "잠실 (LG·두산)": {
+      "games": 576,
+      "R_PF": 90.5,
+      "HR_PF": 67.9,
+      "2B_PF": 95.7,
+      "LHB_HR_idx": 59.0,
+      "RHB_HR_idx": 82.9,
+      "LHB_2B_idx": 94.5
+    },
+    "창원 (NC)": {
+      "games": 288,
+      "R_PF": 99.8,
+      "HR_PF": 117.2,
+      "2B_PF": 100.9,
+      "LHB_HR_idx": 120.3,
+      "RHB_HR_idx": 116.5,
+      "LHB_2B_idx": 95.2
+    }
+  },
+  "winning_formula_40_team_seasons": {
+    "n": 40,
+    "pyth_r": 0.899,
+    "one_run_yoy_r": -0.113,
+    "one_run_yoy_p": 0.5505,
+    "one_run_n": 30,
+    "drivers": {
+      "PitWAR": {
+        "r": 0.822,
+        "p": 0.0,
+        "playoff_avg": 23.43,
+        "non_playoff_avg": 14.38
+      },
+      "OffWAR": {
+        "r": 0.718,
+        "p": 0.0,
+        "playoff_avg": 24.47,
+        "non_playoff_avg": 18.11
+      },
+      "SP_ERA": {
+        "r": -0.451,
+        "p": 0.0035,
+        "playoff_avg": 3.99,
+        "non_playoff_avg": 4.54
+      },
+      "RP_ERA": {
+        "r": -0.64,
+        "p": 0.0,
+        "playoff_avg": 4.41,
+        "non_playoff_avg": 5.22
+      },
+      "OPS": {
+        "r": 0.576,
+        "p": 0.0001,
+        "playoff_avg": 0.76,
+        "non_playoff_avg": 0.73
+      },
+      "OBP": {
+        "r": 0.675,
+        "p": 0.0,
+        "playoff_avg": 0.35,
+        "non_playoff_avg": 0.34
+      },
+      "SLG": {
+        "r": 0.478,
+        "p": 0.0018,
+        "playoff_avg": 0.41,
+        "non_playoff_avg": 0.39
+      },
+      "Domestic_WAR": {
+        "r": 0.9,
+        "p": 0.0,
+        "playoff_avg": 35.69,
+        "non_playoff_avg": 21.42
+      },
+      "Foreign_WAR": {
+        "r": 0.531,
+        "p": 0.0004,
+        "playoff_avg": 13.16,
+        "non_playoff_avg": 9.9
+      },
+      "DefWAR": {
+        "r": 0.494,
+        "p": 0.0012,
+        "playoff_avg": 0.96,
+        "non_playoff_avg": -1.16
+      },
+      "Free_Bases": {
+        "r": -0.401,
+        "p": 0.0104,
+        "playoff_avg": 633.83,
+        "non_playoff_avg": 688.41
+      },
+      "SB_pct": {
+        "r": -0.42,
+        "p": 0.007,
+        "playoff_avg": 73.45,
+        "non_playoff_avg": 75.26
+      },
+      "one_run_wpct": {
+        "r": 0.451,
+        "p": 0.0035,
+        "playoff_avg": 0.54,
+        "non_playoff_avg": 0.47
+      }
+    }
+  }
+}

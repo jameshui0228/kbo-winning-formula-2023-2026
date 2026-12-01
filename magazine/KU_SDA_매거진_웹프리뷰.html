@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>외국인이 아니라 토종 뎁스가 우승을 가른다 | KU-SDA Magazine</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: #FFFFFF;
+  color: #16181D;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.82;
+  font-size: 16.5px;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Minimal Masthead matching editorial web magazine */
+.site-bar {
+  border-bottom: 1px solid #E6E9EF;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.site-brand {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #16181D;
+  text-transform: uppercase;
+}
+.site-brand span { color: #8B0029; } /* Subtle Korea Univ. Crimson accent */
+.site-nav {
+  font-size: 12.5px;
+  color: #6B7280;
+  display: flex;
+  gap: 20px;
+}
+
+article {
+  max-width: 740px;
+  margin: 56px auto 88px auto;
+  padding: 0 24px;
+}
+
+.kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #8B0029;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.30;
+  letter-spacing: -0.025em;
+  color: #111317;
+  margin: 0 0 16px 0;
+}
+
+.deck {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #4E5663;
+  margin: 0 0 24px 0;
+}
+
+.byline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #16181D;
+  border-bottom: 1px solid #E6E9EF;
+  padding: 12px 0;
+  margin-bottom: 36px;
+  font-size: 13px;
+  color: #5A6270;
+}
+.byline strong { color: #16181D; font-weight: 600; }
+
+p {
+  margin: 0 0 20px 0;
+  color: #22262E;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111317;
+  margin: 48px 0 18px 0;
+  padding-top: 16px;
+  border-top: 1px solid #E6E9EF;
+}
+
+/* Pull Quote */
+.pullquote {
+  margin: 32px 0;
+  padding: 4px 0 4px 20px;
+  border-left: 2.5px solid #1B3B6F;
+  font-size: 18.5px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: #1B3B6F;
+  letter-spacing: -0.015em;
+}
+
+/* Wide Figure Break-out */
+figure {
+  margin: 34px -56px;
+  padding: 0;
+}
+figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #ECEFF4;
+}
+figcaption {
+  margin-top: 10px;
+  padding: 0 4px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #646D7A;
+}
+
+@media (max-width: 860px) {
+  figure { margin: 28px 0; }
+  h1 { font-size: 26px; }
+}
+
+/* Editorial Table */
+.tbl-wrap {
+  margin: 28px 0 32px 0;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.8px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+thead th {
+  border-top: 1.5px solid #16181D;
+  border-bottom: 1px solid #16181D;
+  padding: 9px 8px;
+  text-align: left;
+  font-weight: 600;
+  color: #16181D;
+  white-space: nowrap;
+}
+thead th.c { text-align: center; }
+tbody td {
+  border-bottom: 1px solid #E8EBF0;
+  padding: 9px 8px;
+  color: #242830;
+  vertical-align: top;
+}
+tbody td.c { text-align: center; white-space: nowrap; }
+tbody tr.divider td { border-top: 1px solid #BFC6D1; }
+tbody tr:last-child td { border-bottom: 1.5px solid #16181D; }
+.hl-navy { color: #1B3B6F; font-weight: 700; }
+.hl-red { color: #B03A2E; font-weight: 700; }
+.muted { color: #6B7280; font-size: 12.2px; }
+
+/* Methodology Footnote */
+.method-note {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1.5px solid #16181D;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #555D6A;
+}
+.method-note h3 {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #16181D;
+  margin: 0 0 8px 0;
+}
+.method-note ul { margin: 0; padding-left: 18px; }
+.method-note li { margin-bottom: 5px; }
+
+.tag-row {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tag {
+  font-size: 12.5px;
+  color: #5A6270;
+  background: #F4F6F9;
+  padding: 4px 10px;
+}
+</style>
+</head>
+<body>
+
+<header class="site-bar">
+  <div class="site-brand">KU-SDA <span>MAGAZINE</span></div>
+  <div class="site-nav">
+    <span>Archive</span>
+    <span style="color:#16181D;font-weight:600;">Magazine</span>
+    <span>Baseball</span>
+  </div>
+</header>
+
+<article>
+  <div class="kicker">Magazine · KBO Analytics</div>
+  <h1>외국인이 아니라 토종 뎁스가 우승을 가른다:<br>40개 팀-시즌이 증명한 KBO 승리 방정식</h1>
+  <p class="deck">2023–2026 KBO 10개 구단 전수 데이터로 다시 쓴 ‘외국인 농사’의 진실과 3대 야구 통념 검증</p>
+
+  <div class="byline">
+    <span><strong>KU-SDA Baseball Analytics</strong> · 고려대학교 스포츠 데이터 분석 학회</span>
+    <span>2026.11.30 · 읽는 시간 7분</span>
+  </div>
+
+  <figure style="margin-top:0;margin-bottom:32px;">
+    <img src="hero_대표사진_16x9.jpg" alt="잠실야구장 야간 경기 전경" style="border:none;">
+    <figcaption>서울 잠실야구장 야간 경기 전경. 사진: Cyberdoomslayer / Wikimedia Commons (CC BY-SA 4.0)</figcaption>
+  </figure>
+
+  <p>스토브리그가 열리면 한국 야구판에는 늘 같은 문장이 돌아온다. <strong>“결국 KBO는 외국인 농사가 반이다.”</strong></p>
+  <p>틀린 말처럼 들리지 않는다. 2026년 아시아쿼터까지 더해지면서 외국인·쿼터 투수는 리그 선발 이닝의 45% 가까이를 책임졌고, 외국인 타자는 전체 타석의 10.8%만으로 리그 홈런의 19.8%를 생산했다. 에이스 한 명, 거포 한 명이 팀 분위기를 단숨에 바꾸는 장면도 매 시즌 반복된다.</p>
+  <p>그런데 2023년부터 2026년까지 KBO 10개 구단의 40개 팀-시즌 전수 데이터를 펼쳐 놓고 숫자를 대조해 보면, 우리가 믿어 온 통념과는 전혀 다른 풍경이 드러난다.</p>
+  <p>2024년 롯데는 윌커슨(WAR 6.06), 반즈(5.77), 레이예스(3.51)를 앞세워 <strong>외국인 WAR 15.3으로 리그 압도적 1위</strong>를 찍었지만 최종 성적은 7위(66승)였다. 같은 해 키움 역시 후라도(5.80), 헤이수스(4.39), 도슨(3.27)으로 <strong>외국인 WAR 13.5(리그 3위)</strong>를 보유하고도 최하위인 10위(58승)로 시즌을 마쳤다. 2025년 한화는 폰세(8.38)와 와이스(5.95) 쌍두마차로 최근 4년간 단일 시즌 최고치인 <strong>외국인 WAR 18.1</strong>을 폭발시켰지만, 정규시즌 우승 트로피는 외국인 WAR에서 5.5나 뒤졌던 LG(12.6)의 손에 돌아갔다.</p>
+
+  <div class="pullquote">
+    최근 4년간 KBO 정규시즌 1위를 차지한 팀—2023 LG, 2024 KIA, 2025 LG, 2026 KT—은 단 한 번의 예외도 없이 그해 ‘토종 선수단 WAR 리그 1위’ 팀이었다.
+  </div>
+
+  <h2>1. 외국인 농사 신화의 민낯: 81.0% 대 28.2%</h2>
+  <p>40개 팀-시즌 전체의 선수별 WAR을 토종 선수단과 외국인·아시아쿼터 선수단으로 완전히 분리해 정규시즌 승수와의 관계를 측정했다. 격차는 예상보다 훨씬 벌어져 있었다.</p>
+  <p><strong>토종 선수단 WAR은 단독으로 KBO 팀 승수 분산의 81.0%(r = +0.900, R² = 0.810)를 설명했다.</strong> 가을야구에 진출한 상위 5개 팀의 평균 토종 WAR은 35.69, 포스트시즌에 탈락한 하위 5개 팀은 21.42로 무려 <strong>+14.27 WAR</strong>의 간극이 벌어졌다. 반면 <strong>외국인·아시아쿼터 WAR의 단독 설명력은 28.2%(r = +0.531, R² = 0.282)</strong>로 토종의 3분의 1 수준에 머물렀다. 상·하위권 격차도 +3.26 WAR(13.16 대 9.90)로 토종 격차의 4분의 1에도 미치지 못했다.</p>
+
+  <figure>
+    <img src="charts/fig1_domestic_vs_foreign_scatter.png" alt="토종 WAR 대 외국인 WAR 승수 비교">
+    <figcaption>그림 1. 2023–2026 KBO 40개 팀-시즌의 토종 WAR(좌)과 외국인·아시아쿼터 WAR(우)의 승수 설명력 비교. 정규시즌 1위는 4년 연속 토종 WAR 1위였다.</figcaption>
+  </figure>
+
+  <p>두 변수를 함께 투입한 다중회귀 모형(R² = 0.832)을 돌려 보면 구조는 더 선명해진다. 토종 WAR에 외국인 WAR을 추가했을 때 늘어나는 설명력은 81.0%에서 83.2%로 고작 +2.2%p에 불과했고, 단위 스케일을 통일한 표준화 회귀계수(β)는 <strong>토종 0.826 대 외국인 0.167로 정확히 5배 가까이</strong> 차이가 났다. 심지어 타고투저가 극심했던 2024년에는 외국인 WAR과 팀 승수의 상관이 <strong>음수(r = –0.260)</strong>로 돌아서기도 했다. 가을야구 5팀 평균 외국인 WAR(10.6)보다 탈락한 5팀의 평균(12.3)이 오히려 더 높았던 시즌이다.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>시즌·구단</th><th class="c">최종 순위 (승수)</th><th class="c">토종 WAR</th><th class="c">외국인·AQ WAR</th><th>핵심 구도</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>2023 LG</strong></td><td class="c hl-navy">1위 (86승)</td><td class="c hl-navy">42.9 <span class="muted">(1위)</span></td><td class="c">12.9</td><td>토종 야수 28.5 + 토종 불펜 +8.9 완전체</td></tr>
+        <tr><td><strong>2024 KIA</strong></td><td class="c hl-navy">1위 (87승)</td><td class="c hl-navy">38.9 <span class="muted">(1위)</span></td><td class="c">11.2</td><td>토종 야수 뎁스(+7.6)로 외국인 중위권 상쇄</td></tr>
+        <tr><td><strong>2025 LG</strong></td><td class="c hl-navy">1위 (85승)</td><td class="c hl-navy">49.2 <span class="muted">(역대 1위)</span></td><td class="c">12.6</td><td>한화의 역대급 외국인(18.1)을 토종 야수 뎁스(+10.5)로 제압</td></tr>
+        <tr><td><strong>2026 KT</strong></td><td class="c hl-navy">1위 (90승)</td><td class="c hl-navy">42.9 <span class="muted">(1위)</span></td><td class="c">16.1</td><td>토종 선발(14.7)·불펜(+6.1)·야수 뎁스(+5.0) 삼박자</td></tr>
+        <tr class="divider"><td>2024 두산</td><td class="c">4위 (74승 · PO)</td><td class="c hl-navy">36.7</td><td class="c hl-red">8.2</td><td>외국인 투수 줄부상을 토종 야수 뎁스(+5.8)·불펜(+7.6)으로 돌파</td></tr>
+        <tr><td>2024 롯데</td><td class="c hl-red">7위 (66승 · 탈락)</td><td class="c">24.9</td><td class="c hl-navy">15.3 <span class="muted">(1위)</span></td><td>윌커슨·반즈·레이예스 대박에도 토종 전력 열세로 탈락</td></tr>
+        <tr><td>2024 키움</td><td class="c hl-red">10위 (58승 · 탈락)</td><td class="c hl-red">12.6</td><td class="c">13.5 <span class="muted">(3위)</span></td><td>후라도·헤이수스·도슨 활약에도 야수 뎁스 –5.6 추락</td></tr>
+        <tr><td>2025 KIA</td><td class="c hl-red">8위 (65승 · 탈락)</td><td class="c">20.7</td><td class="c">13.7 <span class="muted">(4위)</span></td><td>네일·올러·위즈덤 선전에도 토종 선발 WAR 0.9 붕괴</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>왜 이런 일이 벌어질까? 외국인 선수가 중요하지 않아서가 아니다. <strong>‘모든 팀이 비슷한 수준의 외국인을 데려오기 때문’</strong>이다. 40개 팀-시즌에서 외국인 WAR의 팀 간 표준편차는 3.31에 불과하지만, 토종 WAR의 표준편차는 10.03으로 3배 이상 크다. 외국인 3~4명이 시즌당 10~15 WAR 구간에 촘촘히 몰려 있는 동안, 나머지 20여 명의 토종 로스터에서는 최상위권(+49.2 WAR)과 최하위권(–1.0 WAR) 사이에 무려 50 WAR의 절벽이 벌어진다. 순위는 결국 ‘분산이 큰 변수’가 결정한다.</p>
+
+  <h2>2. ‘주전 스타 5명’보다 ‘토종 불펜’과 ‘6번째 이후 야수 뎁스’</h2>
+  <p>그렇다면 토종 WAR 안에서도 진짜 승부를 가르는 핵심은 무엇일까? 흔히 프랜차이즈 슈퍼스타 몇 명이나 토종 에이스 선발 한 명을 떠올린다. 하지만 40개 팀-시즌의 토종 WAR을 토종 불펜, 토종 선발, 토종 야수 핵심 주전 5명(Top 5), 토종 야수 6번째 이후 선수층(Depth)으로 쪼개어 외국인 투수·타자와 함께 5변수 다중회귀(R² = 0.853)에 넣어 보니 완전히 뜻밖의 순위가 튀어나왔다.</p>
+
+  <figure>
+    <img src="charts/fig2_five_pillars_depth.png" alt="토종 불펜과 야수 뎁스 세부 분해">
+    <figcaption>그림 2. 6대 세부 전력 축의 승수 상관계수(좌)와 2023–2026 연도별 가을야구 상위·하위 5팀 간 WAR 격차(우).</figcaption>
+  </figure>
+
+  <p>첫 번째 반전은 <strong>토종 불펜 WAR이 5개 전력 축 가운데 표준화 영향력 1위(β = 0.473, 단순상관 r = +0.789)</strong>를 차지했다는 사실이다. 가을야구 진출 팀의 평균 토종 불펜 WAR은 +6.18인 반면, 탈락 팀은 +1.72에 그쳤다(+4.47 WAR 격차). 반대로 가장 화려한 스포트라이트를 받는 <strong>외국인 투수 WAR의 승수 상관계수는 r = +0.305(p = 0.056, β = 0.068)</strong>로 5개 축 가운데 꼴찌였다.</p>
+  <p>두 번째 반전은 타선 내부에 숨어 있었다. 토종 야수 중 팀 내 WAR 상위 5명(핵심 주전)의 합산치와 팀 승수의 상관계수는 r = +0.470에 머문 반면, <strong>팀 내 6번째 이하 토종 야수 전체(하위 타선·백업·부상 대체 자원)의 합산 WAR은 r = +0.715</strong>로 훨씬 강한 상관을 보였다. 가을야구 팀의 ‘6번째 이후 토종 야수층’은 평균 <strong>+3.72 WAR</strong>을 보태며 시즌을 버텨 준 반면, 하위 5개 팀은 정확히 <strong>+0.01 WAR</strong>로 대체 수준에 머물렀다.</p>
+  <p>2025년 우승 팀 LG의 6번째 이후 토종 야수 뎁스는 +10.5 WAR, 2024년 우승 팀 KIA는 +7.6 WAR, 2026년 정규시즌 1위 KT는 +5.0 WAR에 달했다. 반대로 2024·2025년 연속 최하위에 머문 키움은 주전 5명 합산 WAR은 각각 15.5·13.5로 중위권 팀들과 큰 차이가 없었음에도 6번째 이후 야수 뎁스가 –5.6, –5.1 WAR로 무너지며 시즌 내내 구멍을 메우지 못했다. 144경기 장기 레이스는 주전 5명의 고점이 아니라, 부상과 체력 저하가 찾아오는 여름철에 <strong>‘6번부터 15번 선수가 마이너스를 찍지 않는 힘’</strong>이 가른다.</p>
+  <p>게다가 2026년 아시아쿼터(AQ) 제도가 도입되면서 “이제 외국인 비중이 더 커졌으니 토종 뎁스 영향력이 줄어들지 않았을까”라는 예상도 빗나갔다. 2026년 토종 WAR의 승수 상관계수는 <strong>r = +0.935</strong>로 4개년 중 오히려 역대 최고치를 경신했고, 상·하위 5팀 간 토종 WAR 격차 역시 +16.1 WAR로 2023년(+9.8)보다 더 벌어졌다.</p>
+
+  <h2>3. 왜 선발이 아니라 불펜이고, 왜 홈런이 아니라 출루인가</h2>
+  <p>40개 팀-시즌의 팀 지표를 나란히 세워 보면 KBO 리그 특유의 두 가지 구조적 대비가 눈에 띈다. <strong>불펜 평균자책점(r = –0.640)이 선발 평균자책점(r = –0.451)보다</strong>, 그리고 <strong>팀 출루율 OBP(r = +0.675)가 팀 장타율 SLG(r = +0.478)보다</strong> 팀 승수를 훨씬 강하게 지배한다는 점이다.</p>
+
+  <figure>
+    <img src="charts/fig3_bullpen_obp_mechanism.png" alt="선발 대 불펜 토종 이닝 점유율 및 KBO 승수 결정 요인">
+    <figcaption>그림 3. 선발과 불펜의 토종 이닝 점유율 구조(좌)와 40개 팀-시즌 KBO 정규시즌 승수 핵심 결정 요인 랭킹(우).</figcaption>
+  </figure>
+
+  <p>선발보다 불펜이 순위를 더 세게 가르는 메커니즘은 단순하고도 명쾌하다. 최근 4년간 KBO 선발 이닝의 <strong>41.5%(2026년 아시아쿼터 원년 44.9%)를 외국인·쿼터 투수가 분담</strong>하면서 10개 구단 선발진의 평균자책점 편차는 표준편차 0.53 안쪽으로 압축되었다. 1·2선발은 어느 팀이나 어느 정도 버텨 낸다. 그러나 <strong>불펜 이닝의 98.6%(2026년에도 94.3%)는 순수 토종 투수가 책임진다.</strong> 외국인 영입으로 급한 불을 끌 수 없는 경기 후반 40%의 이닝에서 팀 간 불펜 평균자책점 편차가 표준편차 0.73으로 크게 벌어지며(가을야구 4.41 대 하위권 5.22), 승패가 갈리는 것이다. 실제로 2025년 SSG는 토종 야수 WAR이 11.7에 그쳤음에도 토종 불펜 WAR +12.8(불펜 ERA 2.97) 하나로 정규시즌 3위(75승)에 올랐고, 반대로 2026년 한화와 NC는 토종 불펜이 나란히 –1.1 WAR(불펜 ERA 5.67 · 5.44)로 무너지며 하위권으로 내려앉았다.</p>
+  <p>타선에서는 홈런과 장타의 화려함 뒤에서 <strong>출루율(OBP, r = +0.675)</strong>이 조용히 승수를 쌓는다. 2023–2026년 4개년 평균 최다승 구단인 LG(연평균 81.2승)는 팀 순장타율(ISO .128)은 리그 중위권이지만, 리그 1위 출루율(.360)과 최저 유인구 추격률(Chase% 26.1%)로 4년 연속 상위권을 지켰다. 여기에 <strong>팀 수비 WAR(r = +0.494, 가을야구 +0.96 대 하위권 –1.16)</strong>과 <strong>공짜 진루 억제(볼넷·사구·폭투·보크 합계, r = –0.401, 634개 대 688개)</strong>까지 더해지면 KBO의 진짜 승리 공식이 완성된다. 화려한 한 방보다 ‘공짜로 베이스를 주지 않고, 아웃을 적게 당하며, 수비로 실점을 막는’ 기본기의 총합이 144경기를 지배한다.</p>
+
+  <h2>4. 4년 전수 데이터가 지운 3대 야구 통념</h2>
+  <p>반대로 야구 중계석과 기사에서 매 시즌 단골처럼 등장하지만, 40개 팀-시즌 전수 검증에서 통계적 실체가 전혀 없는 ‘노이즈’로 판명된 통념도 세 가지나 된다.</p>
+
+  <figure>
+    <img src="charts/fig4_myth_busters_1run.png" alt="1점 차 승률 급반전과 시그널 대 노이즈 비교">
+    <figcaption>그림 4. 1점 차 경기 승률의 연도 간 급반전 사례(좌)와 개인·팀 주요 지표의 연도 간 재현성 비교(우).</figcaption>
+  </figure>
+
+  <p><strong>첫째, “강팀은 1점 차 접전에 강한 DNA가 있다.”</strong> 한 시즌 안에서는 당연히 1점 차 경기에서 많이 이긴 팀이 승수도 많다(당해 상관 r = +0.451). 문제는 그것이 다음 해로 이어지지 않는다는 점이다. 2023–2026년 30개 연속 팀-시즌 페어에서 1점 차 경기 승률의 연도 간 재현성은 <strong>r = –0.113(p = 0.55)</strong>으로 통계적 0이었다. 삼성은 2025년 1점 차 경기에서 9승 17패(.346)로 무너졌지만, 이듬해인 2026년 22승 12패(.647)로 +30.1%p 급반전했다. 반대로 한화는 2025년 24승 18패(.571)의 접전 강자였다가 2026년 9승 22패(.290)로 –28.1%p 추락했다. KT 역시 2024년 .647 → 2025년 .474 → 2026년 .667로 해마다 동전 던지기처럼 요동쳤다.</p>
+  <p><strong>둘째, “득점권 집중력(클러치 DNA)이 팀을 가른다.”</strong> 주자가 있을 때 유독 강하거나 약하다는 ‘득점권 클러치 갭(RISP wOBA – 전체 wOBA)’ 역시 타자 연도 간 재현성 <strong>r = –0.009(p = 0.90)</strong>, 투수 <strong>r = +0.020(p = 0.79)</strong>으로 완벽한 백색 소음이었다. 투수의 물리 구속(v50, YoY +0.920)이나 타자의 헛스윙률(+0.875)·추격률(+0.819)·순장타율(+0.720), 자체 머신러닝 기반 Location+(+0.722)·Pitching+(+0.695)가 해마다 굳건히 재현되는 것과 극명한 대조를 이룬다.</p>
+  <p><strong>셋째, “베이스가 커진 시대, 도루 성공률이 높은 팀이 이긴다.”</strong> 2024년 베이스 크기 확대 이후 KBO 리그 평균 도루 성공률(SB%)은 72.4%에서 74.5%로 실제로 올라갔다. 그러나 40개 팀-시즌에서 팀 도루 성공률과 정규시즌 승수의 상관계수는 오히려 <strong>음수(r = –0.420)</strong>였다. 가을야구 5개 팀의 도루 성공률(73.5%)이 하위 5개 팀(75.3%)보다 오히려 낮았다. 타선 생산력이 부족한 하위권 팀일수록 무리하게 시도하지 않고 확실한 찬스에서만 뛰는 역선택이 작동하기 때문이다. 도루 성공률 자체는 승리의 원인이 아니라 공격 루트가 좁은 팀의 부수 현상에 가깝다.</p>
+
+  <h2>5. 아시아쿼터 시대, 역설적으로 더 비싸진 토종 뎁스</h2>
+  <p>2026년 아시아쿼터 도입으로 KBO 구단들은 이제 외국인 3명과 아시아쿼터 1명, 최대 4명의 해외 자원을 동시에 로스터에 둘 수 있게 되었다. 겉으로 보면 해외 스카우팅의 비중이 더 커진 것처럼 보인다.</p>
+  <p>그러나 40개 팀-시즌이 증명한 승리 방정식은 정반대의 결론을 가리킨다. <strong>외국인·아시아쿼터 제도가 확대되어 구단 간 1~3선발과 중심 타자 1명의 전력이 상향 평준화될수록, 순위를 가르는 결정 변수는 더욱더 ‘외국인이 채워 줄 수 없는 영역’으로 쏠린다.</strong> 경기 후반 94~99%를 막아야 하는 토종 불펜, 긴 시즌의 부상과 피로를 견뎌 내는 6번째 이후 토종 야수층, 그리고 볼넷을 얻어 내고 공짜 진루를 줄이는 출루·수비의 기본기가 바로 그 영역이다.</p>
+  <p>화려한 외국인 스카우팅은 가을야구로 가는 입장권은 끊어 줄 수 있다. 하지만 144경기 페넌트레이스 끝에서 우승 트로피를 들어 올리는 팀은 4년 내내 단 하나의 공식을 따랐다. <strong>외국인이 아니라, 토종 뎁스가 우승을 가른다.</strong></p>
+
+  <div class="method-note">
+    <h3>분석 방법론 및 데이터 기준</h3>
+    <ul>
+      <li><strong>분석 대상:</strong> 2023–2026 KBO 정규시즌 10개 구단 전수(40개 팀-시즌 · 2,866경기 박스스코어 · 882,837구 3D 트래킹 데이터).</li>
+      <li><strong>외국인·아시아쿼터 분류:</strong> 2023–2026년 1군 출전 외국인 투수·타자 및 아시아쿼터 선수 전수 화이트리스트를 적용해 토종 선수단과 중복 없이 분리 집계.</li>
+      <li><strong>이닝 및 지표 처리:</strong> 스탯티즈 야구식 이닝 표기(.1 = 1/3, .2 = 2/3)를 10진수 실이닝으로 환산했으며, 1점 차 경기 승률은 정규시즌 완료 경기(leagueType=10100, state=3) 전수 스코어에서 직접 산출.</li>
+    </ul>
+  </div>
+
+  <div class="tag-row">
+    <span class="tag">#KBO</span>
+    <span class="tag">#승리방정식</span>
+    <span class="tag">#토종뎁스</span>
+    <span class="tag">#외국인선수</span>
+    <span class="tag">#아시아쿼터</span>
+    <span class="tag">#WAR</span>
+    <span class="tag">#KU-SDA</span>
+  </div>
+</article>
+
+</body>
+</html>

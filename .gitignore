@@ -1,0 +1,13 @@
+# Python / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.env
+.tmp_chart_render/
+
+# Large raw pitch-by-pitch & full Statiz exports (excluded for repo size/licensing)
+data_raw/
+*.parquet
+*.zip
